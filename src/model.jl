@@ -145,7 +145,7 @@ function arepFormulation(g::myGraph, ordering::Vector{Int64})
 	cliquesG = clique_edge_cover([i for i=1:g.n], g)
 	
     #variables
-    @variable(md, x[i=1:g.n, j=1:g.n; !hasEdge(h, i, j) && (ordering[i] <= ordering[j]) ] , Bin)
+    @variable(md, 0 <= x[i=1:g.n, j=1:g.n; !hasEdge(h, i, j) && (ordering[i] <= ordering[j]) ] <= 1)
 
     #representative constraint
     for v in 1:h.n

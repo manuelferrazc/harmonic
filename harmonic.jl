@@ -35,57 +35,9 @@ else
     close(fin)
 
     
-    # inicio minhas mudanças pra teste
-    if g.n!=50
+    if g.n>50
         exit(0)
     end
-
-    # g = N2(g)
-
-    # println("\nGraph with $(g.n) vertices and $(g.m) edges")
-
-    # start = time()
-    # size = length(max_clique(g,[i for i in 1:g.n]))
-    # endt = time()-start
-
-    # println("Size of the biggest clique in G: $size, founded in $endt seconds")
-
-    # start = time()
-    # size = length(max_clique_greedy(g,[i for i in 1:g.n]))
-    # endt = time()-start
-
-    # println("Size of the biggest clique in G: $size, founded in $endt seconds")
-
-    # return 0
-
-    # g2 = N2(g)
-
-    # start = time()
-    # size = length(max_clique_greedy(g2,[i for i in 1:g.n]))
-    # endt = time()-start
-
-    # println("Size of the biggest clique in G2: $size, founded in $endt seconds")
-    
-    # for i=1:200
-    #     println("My function2: $(length(cover)) cliques, with $(endt-start) seconds")
-    # end
-    #     start = time()
-    #     cover = clique_edge_cover(random_distinct_subset(g.n),g)
-    #     endt = time()
-    # println("STD function: $(length(cover)) cliques, with $(endt-start) seconds")
-
-    # cover = my_clique_edge_cover([i for i=1:g.n],g)
-    # endt = time()
-
-    # println("My function: $(length(cover)) cliques, with $(endt-start) seconds")
-
-    # start = time()
-    # cover = my_clique_edge_cover2([i for i=1:g.n],g)
-    # endt = time()
-    
-    # return 0
-
-    #fim minhas mudanças pra teste
 
     fsol = open("SOLUTIONS.txt", "a")
 
@@ -175,9 +127,9 @@ else
     #    print(f, mdl)
     #end
 
-    set_optimizer_attribute(mdl, "MemLimit", 6.4)
-    set_optimizer_attribute(mdl, "TimeLimit", 600)
-    set_optimizer_attribute(mdl, "Threads", 12)
+    set_optimizer_attribute(mdl, "MemLimit", 10)
+    set_optimizer_attribute(mdl, "TimeLimit", 1800)
+    set_optimizer_attribute(mdl, "Threads", 1)
 
     optimize!(mdl)
     ret_value = 0
@@ -207,18 +159,18 @@ else
 		    ret_value = STDval(y, g, g.n)
 		else
             # if pm.option == "ASS" || pm.option == "ASSMIN" || pm.option == "ASSDMAX"
-		    ret_value = AREPval(y, g, g.n, order)    
+		    # ret_value = AREPval(y, g, g.n, order)    
 		# else
 		    # println("OK")
 		end
 
 		bestsol = objective_value(mdl)
 		println("bestsol = ", bestsol)
-		gap = relative_gap(mdl)
-		bestbound = objective_bound(mdl)
-		println("bestbound = ", bestbound)
-		solvernodes = node_count(mdl)
-		println("Nodes = ", solvernodes)
+		# gap = relative_gap(mdl)
+		# bestbound = objective_bound(mdl)
+		# println("bestbound = ", bestbound)
+		# solvernodes = node_count(mdl)
+		# println("Nodes = ", solvernodes)
 		solvertime = solve_time(mdl)
 		println("Solver time = ",solvertime)
         
@@ -227,7 +179,8 @@ else
         end
 
 		write(fout, pm.filein)
-		write(fout, ";$bestsol;$bestbound;$gap;$solvernodes;$solvertime\n")
+		# write(fout, ";$bestsol;$bestbound;$gap;$solvernodes;$solvertime\n")
+        write(fout,";$bestsol;$solvertime\n");
 		close(fout)
 		return ret_value
 		

@@ -1,14 +1,38 @@
 set -e
 
-folder="instance/random/rand2"
+# folder="instance/random/rand2"
 # options=("ASSMIN" "ASSDMAX") # "ASSMIN" "ASSDMAX")
-options=("CSEQ" "ONECMAX" "ONECDMAX" "GCSEQ" "ONEGCMAX" "ONEGCDMAX")
+options=("ASS" "ASSMIN" "ASSDMAX" "CSEQ" "ONECMAX" "ONECDMAX" "GCSEQ" "ONEGCMAX" "ONEGCDMAX")
 
-for file in "$folder"/*; do
+for file in "instance/random/rand1"/*; do
   for opt in "${options[@]}"; do
-    out="out/${opt}2.txt"
-    # out="fds"
+    out="outrel/${opt}1.txt"
     echo "Running: julia harmonic.jl \"$file\" \"$out\" \"$opt\""
     julia harmonic.jl "$file" "$out" "$opt"
   done
 done
+
+for file in "instance/random/rand3"/*; do
+  for opt in "${options[@]}"; do
+    out="outrel/${opt}3.txt"
+    echo "Running: julia harmonic.jl \"$file\" \"$out\" \"$opt\""
+    julia harmonic.jl "$file" "$out" "$opt"
+  done
+done
+
+for file in "instance/random/rand4"/*; do
+  for opt in "${options[@]}"; do
+    out="outrel/${opt}4.txt"
+    echo "Running: julia harmonic.jl \"$file\" \"$out\" \"$opt\""
+    julia harmonic.jl "$file" "$out" "$opt"
+  done
+done
+
+for file in "instance/random/rand5"/*; do
+  for opt in "${options[@]}"; do
+    out="outrel/${opt}5.txt"
+    echo "Running: julia harmonic.jl \"$file\" \"$out\" \"$opt\""
+    julia harmonic.jl "$file" "$out" "$opt"
+  done
+done
+
