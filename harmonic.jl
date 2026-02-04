@@ -128,7 +128,7 @@ else
     #end
 
     set_optimizer_attribute(mdl, "MemLimit", 10)
-    set_optimizer_attribute(mdl, "TimeLimit", 1800)
+    set_optimizer_attribute(mdl, "TimeLimit", 3600)
     set_optimizer_attribute(mdl, "Threads", 1)
 
     optimize!(mdl)
