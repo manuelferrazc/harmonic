@@ -28,7 +28,7 @@ options=("ASS" "ASSMIN" "ASSDMAX" "CSEQ" "ONECMAX" "ONECDMAX" "GCSEQ" "ONEGCMAX"
 #   done
 # done
 
-for file in "instance/random/rand5"/*; do
+for file in "instance/random/rand4"/*; do
   for opt in "${options[@]}"; do
     out="outrel/${opt}5.txt"
     echo "Running: julia harmonic.jl \"$file\" \"$out\" \"$opt\""

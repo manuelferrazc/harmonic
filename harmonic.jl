@@ -35,7 +35,7 @@ else
     close(fin)
 
     
-    if g.n>50
+    if g.n!=50
         exit(0)
     end
 
@@ -142,7 +142,8 @@ else
 
         solvertime = solve_time(mdl)
         println("Solver time = ",solvertime)
-        write(fout, ";-;-;-;-;memlimit\n")
+        # write(fout, ";-;-;-;-;memlimit\n")
+        write(fout, ";-;memlimit\n")
         
         close(fout)
 

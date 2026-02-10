@@ -38,4 +38,3 @@ instance/random/rand4/GRAPH_40_0.60_4.col;40.0;0.08293604850769043
 instance/random/rand4/GRAPH_40_0.70_4.col;40.0;0.07043981552124023
 instance/random/rand4/GRAPH_40_0.80_4.col;40.0;0.0353391170501709
 instance/random/rand4/GRAPH_40_0.90_4.col;40.0;0.0024309158325195312
-instance/random/rand4/GRAPH_50_0.10_4.col;12.80051260145237;90.63284802436829
