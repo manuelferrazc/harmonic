@@ -37,3 +37,13 @@ instance/random/rand4/GRAPH_40_0.5_4.col;7.0;8.597995042800903
 instance/random/rand4/GRAPH_40_0.60_4.col;40.0;0.0770721435546875
 instance/random/rand4/GRAPH_40_0.70_4.col;40.0;0.06204390525817871
 instance/random/rand4/GRAPH_40_0.80_4.col;40.0;0.03232598304748535
+instance/random/rand4/GRAPH_50_0.10_4.col;13.108695652173914;53.82429885864258
+instance/random/rand4/GRAPH_50_0.20_4.col;24.166666666666664;15.436093091964722
+instance/random/rand4/GRAPH_50_0.30_4.col;45.5;0.20507502555847168
+instance/random/rand4/GRAPH_50_0.40_4.col;49.0;0.13949012756347656
+instance/random/rand4/GRAPH_50_0.50_4.col;50.0;0.13891100883483887
+instance/random/rand4/GRAPH_50_0.5_4.col;8.0;21.843904972076416
+instance/random/rand4/GRAPH_50_0.60_4.col;50.0;0.09549593925476074
+instance/random/rand4/GRAPH_50_0.70_4.col;50.0;0.04407215118408203
+instance/random/rand4/GRAPH_50_0.80_4.col;50.0;0.019600868225097656
+instance/random/rand4/GRAPH_50_0.90_4.col;50.0;0.0011780261993408203
