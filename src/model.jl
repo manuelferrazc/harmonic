@@ -138,14 +138,19 @@ function repFormulation(g::myGraph)
 end
 
 
-function arepFormulation(g::myGraph, ordering::Vector{Int64})
+function arepFormulation(g::myGraph, ordering::Vector{Int64}, rel::Bool = true)
     md =  Model(Gurobi.Optimizer)
     h = N2(g)
 	cliquesH = [clique_edge_cover(toList(getAntiPlus(h, v, ordering)), h) for v=1:g.n] 
 	cliquesG = clique_edge_cover([i for i=1:g.n], g)
 	
     #variables
-    @variable(md, 0 <= x[i=1:g.n, j=1:g.n; !hasEdge(h, i, j) && (ordering[i] <= ordering[j]) ] <= 1)
+    if rel
+        @variable(md, 0 <= x[i=1:g.n, j=1:g.n; !hasEdge(h, i, j) && (ordering[i] <= ordering[j]) ] <= 1)
+    else
+        @variable(md, x[i=1:g.n, j=1:g.n; !hasEdge(h, i, j) && (ordering[i] <= ordering[j]) ], Bin)
+    end
+
 
     #representative constraint
     for v in 1:h.n

@@ -127,6 +127,18 @@ function getAntiList(g::myGraph, v::Integer)
     return p
 end
 
+# Vector of vertices that are not v and neither adjacents of v
+
+function getAntiListPlus(g::myGraph, v::Integer, ordering::Vector{Int})
+    p = []
+    for u = 1:g.n
+        if !hasEdge(g, v, u) && (ordering[v]<ordering[u])
+            push!(p, u)
+        end
+    end
+    return p
+end
+
 # List of vertices that are not v and not adjacents of v and are greater than v in the ordering
 
 function getAntiPlus(g::myGraph, v::Integer, ordering::Vector{Int64})

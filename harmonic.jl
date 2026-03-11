@@ -35,9 +35,9 @@ else
     close(fin)
 
     
-    if g.n!=50
-        exit(0)
-    end
+    # if g.n!=50
+    #     exit(0)
+    # end
 
     fsol = open("SOLUTIONS.txt", "a")
 
