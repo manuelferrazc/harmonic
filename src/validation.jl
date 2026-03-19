@@ -99,15 +99,55 @@ function clique_ordering(g::myGraph, get_clique::F) where {F}
     return ordering
 end
 
-function one_clique_ordering(g::myGraph, ordering::Vector{Int}, get_clique::F) where {F}
+function one_clique_ordering(g::myGraph, ordering::Vector{Int}, get_clique::F, DMAX::Bool = false) where {F}
     h = N2(g)
 
     for i = 1:g.n
         ordering[i] += 1
     end
-    
-    for i in get_clique(h,[i for i = 1:g.n])
+
+    C = get_clique(h,[i for i = 1:g.n])
+    for i in C
         ordering[i] = 1
+    end
+
+    if !DMAX 
+        return ordering
+    end
+
+    deg = [degree(g,v) for v=1:g.n]
+    del = [false for v=1:g.n]
+
+    for i in C
+        del[i] = true
+        for j in getNeigList(g,i)
+            deg[j]-=1
+        end
+    end
+
+    cnt = 2
+
+    for i=1:g.n
+        next = -1
+        max = -1
+
+        for v=1:g.n
+            if del[v]==false && deg[v]>max
+                max = deg[v]
+                next = v
+            end
+        end
+
+        if next==-1 break end
+
+        for u=getNeigList(g,next)
+            deg[u]-=1
+        end
+
+        ordering[next] = cnt
+        cnt+=1
+
+        del[next] = true
     end
 
     return ordering

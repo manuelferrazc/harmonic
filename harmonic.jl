@@ -35,9 +35,9 @@ else
     close(fin)
 
     
-    # if g.n!=50
-    #     exit(0)
-    # end
+    if g.n>40
+        exit(0)
+    end
 
     fsol = open("SOLUTIONS.txt", "a")
 
@@ -53,6 +53,12 @@ else
         y = auxy
     elseif pm.option == "ASS"
         order = maxDegreeOrdering(g)
+        (aux, auxy) = arepFormulation(g, order)
+        mdl = aux
+        y = auxy
+    elseif pm.option == "ASS2"
+        g2 = N2(g)
+        order = maxDegreeOrdering(g2)
         (aux, auxy) = arepFormulation(g, order)
         mdl = aux
         y = auxy
@@ -91,7 +97,7 @@ else
         y = auxy
     elseif pm.option == "ONECDMAX"
         order = maxDynamicDegreeOrdering(g)
-        order = one_clique_ordering(g, order, max_clique)
+        order = one_clique_ordering(g, order, max_clique,true)
         (aux, auxy) = arepFormulation(g, order)
         mdl = aux
         y = auxy
@@ -109,8 +115,8 @@ else
         mdl = aux
         y = auxy
     elseif pm.option == "ONEGCDMAX"
-        order = maxDynamicDegreeOrdering(g)
-        order = one_clique_ordering(g, order, max_clique_greedy)
+        order = [0 for i in 1:g.n]
+        order = one_clique_ordering(g, order, max_clique_greedy,true)
         (aux, auxy) = arepFormulation(g, order)
         mdl = aux
         y = auxy
@@ -160,18 +166,18 @@ else
 		    ret_value = STDval(y, g, g.n)
 		else
             # if pm.option == "ASS" || pm.option == "ASSMIN" || pm.option == "ASSDMAX"
-		    # ret_value = AREPval(y, g, g.n, order)    
+		    ret_value = AREPval(y, g, g.n, order)    
 		# else
 		    # println("OK")
 		end
 
 		bestsol = objective_value(mdl)
 		println("bestsol = ", bestsol)
-		# gap = relative_gap(mdl)
-		# bestbound = objective_bound(mdl)
-		# println("bestbound = ", bestbound)
-		# solvernodes = node_count(mdl)
-		# println("Nodes = ", solvernodes)
+		gap = relative_gap(mdl)
+		bestbound = objective_bound(mdl)
+		println("bestbound = ", bestbound)
+		solvernodes = node_count(mdl)
+		println("Nodes = ", solvernodes)
 		solvertime = solve_time(mdl)
 		println("Solver time = ",solvertime)
         
@@ -180,8 +186,8 @@ else
         end
 
 		write(fout, pm.filein)
-		# write(fout, ";$bestsol;$bestbound;$gap;$solvernodes;$solvertime\n")
-        write(fout,";$bestsol;$solvertime\n");
+		write(fout, ";$bestsol;$bestbound;$gap;$solvernodes;$solvertime\n")
+        # write(fout,";$bestsol;$solvertime\n");
 		close(fout)
 		return ret_value
 		

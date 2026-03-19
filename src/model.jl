@@ -138,7 +138,7 @@ function repFormulation(g::myGraph)
 end
 
 
-function arepFormulation(g::myGraph, ordering::Vector{Int64}, rel::Bool = true)
+function arepFormulation(g::myGraph, ordering::Vector{Int64}, rel::Bool = false)
     md =  Model(Gurobi.Optimizer)
     h = N2(g)
 	cliquesH = [clique_edge_cover(toList(getAntiPlus(h, v, ordering)), h) for v=1:g.n] 

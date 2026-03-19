@@ -56,22 +56,28 @@ else
         y = auxy
     elseif pm.option == "ASS"
         order = maxDegreeOrdering(g)
-        (aux, auxy) = arepFormulation(g, order)
+        (aux, auxy) = arepFormulation(g, order, true)
+        mdl = aux
+        y = auxy
+    elseif pm.option == "ASS2"
+        g2 = N2(g)
+        order = maxDegreeOrdering(g2)
+        (aux, auxy) = arepFormulation(g, order, true)
         mdl = aux
         y = auxy
     elseif pm.option == "ASSMIN"
         order = minDegreeOrdering(g)
-        (aux, auxy) = arepFormulation(g, order)
+        (aux, auxy) = arepFormulation(g, order, true)
         mdl = aux
         y = auxy
     elseif pm.option == "ASSDMAX"
         order = maxDynamicDegreeOrdering(g)
-        (aux, auxy) = arepFormulation(g, order)
+        (aux, auxy) = arepFormulation(g, order, true)
         mdl = aux
         y = auxy
     elseif pm.option == "ASSN"
         order = maxDegreeOrdering(g)
-        (aux, auxy) = arepFormulation(g, order)
+        (aux, auxy) = arepFormulation(g, order, true)
         set_optimizer_attribute(aux, "NodeLimit", 1)
         mdl = aux
         y = auxy
@@ -83,38 +89,38 @@ else
 
     elseif pm.option == "CSEQ"
         order = clique_ordering(g, max_clique)
-        (aux, auxy) = arepFormulation(g, order)
+        (aux, auxy) = arepFormulation(g, order, true)
         mdl = aux
         y = auxy
     elseif pm.option == "ONECMAX"
         order = maxDegreeOrdering(g)
         order = one_clique_ordering(g, order, max_clique)
-        (aux, auxy) = arepFormulation(g, order)
+        (aux, auxy) = arepFormulation(g, order, true)
         mdl = aux
         y = auxy
     elseif pm.option == "ONECDMAX"
         order = maxDynamicDegreeOrdering(g)
         order = one_clique_ordering(g, order, max_clique)
-        (aux, auxy) = arepFormulation(g, order)
+        (aux, auxy) = arepFormulation(g, order, true)
         mdl = aux
         y = auxy
 
     elseif pm.option == "GCSEQ"
         order = clique_ordering(g, max_clique_greedy)
 
-        (aux, auxy) = arepFormulation(g, order)
+        (aux, auxy) = arepFormulation(g, order, true)
         mdl = aux
         y = auxy
     elseif pm.option == "ONEGCMAX"
         order = maxDegreeOrdering(g)
         order = one_clique_ordering(g, order, max_clique_greedy)
-        (aux, auxy) = arepFormulation(g, order)
+        (aux, auxy) = arepFormulation(g, order, true)
         mdl = aux
         y = auxy
     elseif pm.option == "ONEGCDMAX"
         order = maxDynamicDegreeOrdering(g)
         order = one_clique_ordering(g, order, max_clique_greedy)
-        (aux, auxy) = arepFormulation(g, order)
+        (aux, auxy) = arepFormulation(g, order, true)
         mdl = aux
         y = auxy
     
