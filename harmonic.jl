@@ -35,7 +35,7 @@ else
     close(fin)
 
     
-    if g.n>40
+    if g.n>50
         exit(0)
     end
 
@@ -133,7 +133,7 @@ else
     #    print(f, mdl)
     #end
 
-    set_optimizer_attribute(mdl, "MemLimit", 10)
+    set_optimizer_attribute(mdl, "MemLimit", 8)
     set_optimizer_attribute(mdl, "TimeLimit", 3600)
     set_optimizer_attribute(mdl, "Threads", 1)
 
@@ -160,36 +160,36 @@ else
     
     #if is_solved_and_feasible(mdl)
 
-		if pm.option == "PURE"
-		    ret_value = REPval(y, g, g.n)
-		elseif pm.option == "STD"
-		    ret_value = STDval(y, g, g.n)
-		else
-            # if pm.option == "ASS" || pm.option == "ASSMIN" || pm.option == "ASSDMAX"
-		    ret_value = AREPval(y, g, g.n, order)    
-		# else
-		    # println("OK")
-		end
+	if pm.option == "PURE"
+	    ret_value = REPval(y, g, g.n)
+	elseif pm.option == "STD"
+	    ret_value = STDval(y, g, g.n)
+	else
+        # if pm.option == "ASS" || pm.option == "ASSMIN" || pm.option == "ASSDMAX"
+	    ret_value = AREPval(y, g, g.n, order)    
+	# else
+	    # println("OK")
+	end
 
-		bestsol = objective_value(mdl)
-		println("bestsol = ", bestsol)
-		gap = relative_gap(mdl)
-		bestbound = objective_bound(mdl)
-		println("bestbound = ", bestbound)
-		solvernodes = node_count(mdl)
-		println("Nodes = ", solvernodes)
-		solvertime = solve_time(mdl)
-		println("Solver time = ",solvertime)
+	bestsol = objective_value(mdl)
+	println("bestsol = ", bestsol)
+	gap = relative_gap(mdl)
+	bestbound = objective_bound(mdl)
+	println("bestbound = ", bestbound)
+	solvernodes = node_count(mdl)
+	println("Nodes = ", solvernodes)
+	solvertime = solve_time(mdl)
+	println("Solver time = ",solvertime)
         
-        if status==TIME_LIMIT
-            solvertime = "timeout"
-        end
+    if status==TIME_LIMIT
+        solvertime = "timeout"
+    end
 
-		write(fout, pm.filein)
-		write(fout, ";$bestsol;$bestbound;$gap;$solvernodes;$solvertime\n")
-        # write(fout,";$bestsol;$solvertime\n");
-		close(fout)
-		return ret_value
+	write(fout, pm.filein)
+	write(fout, ";$bestsol;$bestbound;$gap;$solvernodes;$solvertime\n")
+    # write(fout,";$bestsol;$solvertime\n");
+	close(fout)
+	return ret_value
 		
 	#else
 	#	write(fout, pm.filein)
