@@ -14,11 +14,9 @@ end
 
 
 function readParam(x)
-    if length(x) != 5
-        return Param("grafo1.col", "saida.txt", "NO")
-    end
-    if length(x) == 3 return Param(x[1],x[2],x[3]) end
-    return Param(x[1], x[2], x[3], x[4], x[5])
+    if length(x) == 3 return Param(x[1],x[2],x[3],"","") end
+    if length(x) == 5 return Param(x[1], x[2], x[3], x[4], x[5]) end
+    return Param("grafo1.col", "saida.txt", "NO","","")
 end
 
 
