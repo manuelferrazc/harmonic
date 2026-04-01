@@ -93,7 +93,7 @@ function findIndSetGreedy(
 end
 
 
-function verify(g2::myGraph,
+function cut1(g2::myGraph,
                 md_aux_t,
                 mdl::Model,
                 order::Vector{Int},
@@ -168,6 +168,40 @@ function verify(g2::myGraph,
 end
 
 
+# function cut2(g2::myGraph,
+#                 md_aux_t,
+#                 mdl::Model,
+#                 order::Vector{Int},
+#                 notNeig::Vector{Vector{Int}},
+#                 Neig::Vector{Vector{Int}},
+#                 degree::Vector{Int},
+#                 sol
+#     )
+
+#     x = value.(sol)
+
+#     for v in 1:g.n
+#         (md_aux,xAux) = md_aux_t[v]
+
+#         for w in 1:g.n
+#             if w==v break end
+
+#             anti = getAntiListPlus(g2,w)
+
+#             @objective(md_aux,Max,
+#                 sum(xAux[v,i]*lenght(intersect(Neig[i],anti)) for i in notNeig[v])
+#             )
+
+#             optimize!(md_aux)
+
+            
+
+#         end
+#     end
+
+#     return false
+# end
+
 function run(g::myGraph, mdl::Model, pm, ordering::Vector{Int},x)
     order2 = [(ordering[i],i) for i in 1:g.n]
     sort!(order2)
@@ -192,7 +226,7 @@ function run(g::myGraph, mdl::Model, pm, ordering::Vector{Int},x)
     while true        
         optimize!(mdl)
 
-        if verify(g2,md_aux,mdl,ordering,order2,first,notNeig,deg,x,LP) break
+        if cut1(g2,md_aux,mdl,ordering,order2,first,notNeig,deg,x,LP) break
         end
     end
 
