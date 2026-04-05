@@ -1,1000 +1,1000 @@
-instance/random/rand4/GRAPH_60_0.30_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_60_0.40_4.col" "outrel/ASS4.txt" "ASS"
-Param("instance/random/rand4/GRAPH_60_0.40_4.col", "outrel/ASS4.txt", "ASS")
-instance/random/rand4/GRAPH_60_0.40_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_60_0.40_4.col" "outrel/ASSMIN4.txt" "ASSMIN"
-Param("instance/random/rand4/GRAPH_60_0.40_4.col", "outrel/ASSMIN4.txt", "ASSMIN")
-instance/random/rand4/GRAPH_60_0.40_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_60_0.40_4.col" "outrel/ASSDMAX4.txt" "ASSDMAX"
-Param("instance/random/rand4/GRAPH_60_0.40_4.col", "outrel/ASSDMAX4.txt", "ASSDMAX")
-instance/random/rand4/GRAPH_60_0.40_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_60_0.40_4.col" "outrel/CSEQ4.txt" "CSEQ"
-Param("instance/random/rand4/GRAPH_60_0.40_4.col", "outrel/CSEQ4.txt", "CSEQ")
-instance/random/rand4/GRAPH_60_0.40_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_60_0.40_4.col" "outrel/ONECMAX4.txt" "ONECMAX"
-Param("instance/random/rand4/GRAPH_60_0.40_4.col", "outrel/ONECMAX4.txt", "ONECMAX")
-instance/random/rand4/GRAPH_60_0.40_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_60_0.40_4.col" "outrel/ONECDMAX4.txt" "ONECDMAX"
-Param("instance/random/rand4/GRAPH_60_0.40_4.col", "outrel/ONECDMAX4.txt", "ONECDMAX")
-instance/random/rand4/GRAPH_60_0.40_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_60_0.40_4.col" "outrel/GCSEQ4.txt" "GCSEQ"
-Param("instance/random/rand4/GRAPH_60_0.40_4.col", "outrel/GCSEQ4.txt", "GCSEQ")
-instance/random/rand4/GRAPH_60_0.40_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_60_0.40_4.col" "outrel/ONEGCMAX4.txt" "ONEGCMAX"
-Param("instance/random/rand4/GRAPH_60_0.40_4.col", "outrel/ONEGCMAX4.txt", "ONEGCMAX")
-instance/random/rand4/GRAPH_60_0.40_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_60_0.40_4.col" "outrel/ONEGCDMAX4.txt" "ONEGCDMAX"
-Param("instance/random/rand4/GRAPH_60_0.40_4.col", "outrel/ONEGCDMAX4.txt", "ONEGCDMAX")
-instance/random/rand4/GRAPH_60_0.40_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_60_0.50_4.col" "outrel/ASS4.txt" "ASS"
-Param("instance/random/rand4/GRAPH_60_0.50_4.col", "outrel/ASS4.txt", "ASS")
-instance/random/rand4/GRAPH_60_0.50_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_60_0.50_4.col" "outrel/ASSMIN4.txt" "ASSMIN"
-Param("instance/random/rand4/GRAPH_60_0.50_4.col", "outrel/ASSMIN4.txt", "ASSMIN")
-instance/random/rand4/GRAPH_60_0.50_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_60_0.50_4.col" "outrel/ASSDMAX4.txt" "ASSDMAX"
-Param("instance/random/rand4/GRAPH_60_0.50_4.col", "outrel/ASSDMAX4.txt", "ASSDMAX")
-instance/random/rand4/GRAPH_60_0.50_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_60_0.50_4.col" "outrel/CSEQ4.txt" "CSEQ"
-Param("instance/random/rand4/GRAPH_60_0.50_4.col", "outrel/CSEQ4.txt", "CSEQ")
-instance/random/rand4/GRAPH_60_0.50_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_60_0.50_4.col" "outrel/ONECMAX4.txt" "ONECMAX"
-Param("instance/random/rand4/GRAPH_60_0.50_4.col", "outrel/ONECMAX4.txt", "ONECMAX")
-instance/random/rand4/GRAPH_60_0.50_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_60_0.50_4.col" "outrel/ONECDMAX4.txt" "ONECDMAX"
-Param("instance/random/rand4/GRAPH_60_0.50_4.col", "outrel/ONECDMAX4.txt", "ONECDMAX")
-instance/random/rand4/GRAPH_60_0.50_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_60_0.50_4.col" "outrel/GCSEQ4.txt" "GCSEQ"
-Param("instance/random/rand4/GRAPH_60_0.50_4.col", "outrel/GCSEQ4.txt", "GCSEQ")
-instance/random/rand4/GRAPH_60_0.50_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_60_0.50_4.col" "outrel/ONEGCMAX4.txt" "ONEGCMAX"
-Param("instance/random/rand4/GRAPH_60_0.50_4.col", "outrel/ONEGCMAX4.txt", "ONEGCMAX")
-instance/random/rand4/GRAPH_60_0.50_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_60_0.50_4.col" "outrel/ONEGCDMAX4.txt" "ONEGCDMAX"
-Param("instance/random/rand4/GRAPH_60_0.50_4.col", "outrel/ONEGCDMAX4.txt", "ONEGCDMAX")
-instance/random/rand4/GRAPH_60_0.50_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_60_0.5_4.col" "outrel/ASS4.txt" "ASS"
-Param("instance/random/rand4/GRAPH_60_0.5_4.col", "outrel/ASS4.txt", "ASS")
-instance/random/rand4/GRAPH_60_0.5_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_60_0.5_4.col" "outrel/ASSMIN4.txt" "ASSMIN"
-Param("instance/random/rand4/GRAPH_60_0.5_4.col", "outrel/ASSMIN4.txt", "ASSMIN")
-instance/random/rand4/GRAPH_60_0.5_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_60_0.5_4.col" "outrel/ASSDMAX4.txt" "ASSDMAX"
-Param("instance/random/rand4/GRAPH_60_0.5_4.col", "outrel/ASSDMAX4.txt", "ASSDMAX")
-instance/random/rand4/GRAPH_60_0.5_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_60_0.5_4.col" "outrel/CSEQ4.txt" "CSEQ"
-Param("instance/random/rand4/GRAPH_60_0.5_4.col", "outrel/CSEQ4.txt", "CSEQ")
-instance/random/rand4/GRAPH_60_0.5_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_60_0.5_4.col" "outrel/ONECMAX4.txt" "ONECMAX"
-Param("instance/random/rand4/GRAPH_60_0.5_4.col", "outrel/ONECMAX4.txt", "ONECMAX")
-instance/random/rand4/GRAPH_60_0.5_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_60_0.5_4.col" "outrel/ONECDMAX4.txt" "ONECDMAX"
-Param("instance/random/rand4/GRAPH_60_0.5_4.col", "outrel/ONECDMAX4.txt", "ONECDMAX")
-instance/random/rand4/GRAPH_60_0.5_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_60_0.5_4.col" "outrel/GCSEQ4.txt" "GCSEQ"
-Param("instance/random/rand4/GRAPH_60_0.5_4.col", "outrel/GCSEQ4.txt", "GCSEQ")
-instance/random/rand4/GRAPH_60_0.5_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_60_0.5_4.col" "outrel/ONEGCMAX4.txt" "ONEGCMAX"
-Param("instance/random/rand4/GRAPH_60_0.5_4.col", "outrel/ONEGCMAX4.txt", "ONEGCMAX")
-instance/random/rand4/GRAPH_60_0.5_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_60_0.5_4.col" "outrel/ONEGCDMAX4.txt" "ONEGCDMAX"
-Param("instance/random/rand4/GRAPH_60_0.5_4.col", "outrel/ONEGCDMAX4.txt", "ONEGCDMAX")
-instance/random/rand4/GRAPH_60_0.5_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_60_0.60_4.col" "outrel/ASS4.txt" "ASS"
-Param("instance/random/rand4/GRAPH_60_0.60_4.col", "outrel/ASS4.txt", "ASS")
-instance/random/rand4/GRAPH_60_0.60_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_60_0.60_4.col" "outrel/ASSMIN4.txt" "ASSMIN"
-Param("instance/random/rand4/GRAPH_60_0.60_4.col", "outrel/ASSMIN4.txt", "ASSMIN")
-instance/random/rand4/GRAPH_60_0.60_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_60_0.60_4.col" "outrel/ASSDMAX4.txt" "ASSDMAX"
-Param("instance/random/rand4/GRAPH_60_0.60_4.col", "outrel/ASSDMAX4.txt", "ASSDMAX")
-instance/random/rand4/GRAPH_60_0.60_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_60_0.60_4.col" "outrel/CSEQ4.txt" "CSEQ"
-Param("instance/random/rand4/GRAPH_60_0.60_4.col", "outrel/CSEQ4.txt", "CSEQ")
-instance/random/rand4/GRAPH_60_0.60_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_60_0.60_4.col" "outrel/ONECMAX4.txt" "ONECMAX"
-Param("instance/random/rand4/GRAPH_60_0.60_4.col", "outrel/ONECMAX4.txt", "ONECMAX")
-instance/random/rand4/GRAPH_60_0.60_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_60_0.60_4.col" "outrel/ONECDMAX4.txt" "ONECDMAX"
-Param("instance/random/rand4/GRAPH_60_0.60_4.col", "outrel/ONECDMAX4.txt", "ONECDMAX")
-instance/random/rand4/GRAPH_60_0.60_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_60_0.60_4.col" "outrel/GCSEQ4.txt" "GCSEQ"
-Param("instance/random/rand4/GRAPH_60_0.60_4.col", "outrel/GCSEQ4.txt", "GCSEQ")
-instance/random/rand4/GRAPH_60_0.60_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_60_0.60_4.col" "outrel/ONEGCMAX4.txt" "ONEGCMAX"
-Param("instance/random/rand4/GRAPH_60_0.60_4.col", "outrel/ONEGCMAX4.txt", "ONEGCMAX")
-instance/random/rand4/GRAPH_60_0.60_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_60_0.60_4.col" "outrel/ONEGCDMAX4.txt" "ONEGCDMAX"
-Param("instance/random/rand4/GRAPH_60_0.60_4.col", "outrel/ONEGCDMAX4.txt", "ONEGCDMAX")
-instance/random/rand4/GRAPH_60_0.60_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_60_0.70_4.col" "outrel/ASS4.txt" "ASS"
-Param("instance/random/rand4/GRAPH_60_0.70_4.col", "outrel/ASS4.txt", "ASS")
-instance/random/rand4/GRAPH_60_0.70_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_60_0.70_4.col" "outrel/ASSMIN4.txt" "ASSMIN"
-Param("instance/random/rand4/GRAPH_60_0.70_4.col", "outrel/ASSMIN4.txt", "ASSMIN")
-instance/random/rand4/GRAPH_60_0.70_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_60_0.70_4.col" "outrel/ASSDMAX4.txt" "ASSDMAX"
-Param("instance/random/rand4/GRAPH_60_0.70_4.col", "outrel/ASSDMAX4.txt", "ASSDMAX")
-instance/random/rand4/GRAPH_60_0.70_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_60_0.70_4.col" "outrel/CSEQ4.txt" "CSEQ"
-Param("instance/random/rand4/GRAPH_60_0.70_4.col", "outrel/CSEQ4.txt", "CSEQ")
-instance/random/rand4/GRAPH_60_0.70_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_60_0.70_4.col" "outrel/ONECMAX4.txt" "ONECMAX"
-Param("instance/random/rand4/GRAPH_60_0.70_4.col", "outrel/ONECMAX4.txt", "ONECMAX")
-instance/random/rand4/GRAPH_60_0.70_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_60_0.70_4.col" "outrel/ONECDMAX4.txt" "ONECDMAX"
-Param("instance/random/rand4/GRAPH_60_0.70_4.col", "outrel/ONECDMAX4.txt", "ONECDMAX")
-instance/random/rand4/GRAPH_60_0.70_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_60_0.70_4.col" "outrel/GCSEQ4.txt" "GCSEQ"
-Param("instance/random/rand4/GRAPH_60_0.70_4.col", "outrel/GCSEQ4.txt", "GCSEQ")
-instance/random/rand4/GRAPH_60_0.70_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_60_0.70_4.col" "outrel/ONEGCMAX4.txt" "ONEGCMAX"
-Param("instance/random/rand4/GRAPH_60_0.70_4.col", "outrel/ONEGCMAX4.txt", "ONEGCMAX")
-instance/random/rand4/GRAPH_60_0.70_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_60_0.70_4.col" "outrel/ONEGCDMAX4.txt" "ONEGCDMAX"
-Param("instance/random/rand4/GRAPH_60_0.70_4.col", "outrel/ONEGCDMAX4.txt", "ONEGCDMAX")
-instance/random/rand4/GRAPH_60_0.70_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_60_0.80_4.col" "outrel/ASS4.txt" "ASS"
-Param("instance/random/rand4/GRAPH_60_0.80_4.col", "outrel/ASS4.txt", "ASS")
-instance/random/rand4/GRAPH_60_0.80_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_60_0.80_4.col" "outrel/ASSMIN4.txt" "ASSMIN"
-Param("instance/random/rand4/GRAPH_60_0.80_4.col", "outrel/ASSMIN4.txt", "ASSMIN")
-instance/random/rand4/GRAPH_60_0.80_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_60_0.80_4.col" "outrel/ASSDMAX4.txt" "ASSDMAX"
-Param("instance/random/rand4/GRAPH_60_0.80_4.col", "outrel/ASSDMAX4.txt", "ASSDMAX")
-instance/random/rand4/GRAPH_60_0.80_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_60_0.80_4.col" "outrel/CSEQ4.txt" "CSEQ"
-Param("instance/random/rand4/GRAPH_60_0.80_4.col", "outrel/CSEQ4.txt", "CSEQ")
-instance/random/rand4/GRAPH_60_0.80_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_60_0.80_4.col" "outrel/ONECMAX4.txt" "ONECMAX"
-Param("instance/random/rand4/GRAPH_60_0.80_4.col", "outrel/ONECMAX4.txt", "ONECMAX")
-instance/random/rand4/GRAPH_60_0.80_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_60_0.80_4.col" "outrel/ONECDMAX4.txt" "ONECDMAX"
-Param("instance/random/rand4/GRAPH_60_0.80_4.col", "outrel/ONECDMAX4.txt", "ONECDMAX")
-instance/random/rand4/GRAPH_60_0.80_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_60_0.80_4.col" "outrel/GCSEQ4.txt" "GCSEQ"
-Param("instance/random/rand4/GRAPH_60_0.80_4.col", "outrel/GCSEQ4.txt", "GCSEQ")
-instance/random/rand4/GRAPH_60_0.80_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_60_0.80_4.col" "outrel/ONEGCMAX4.txt" "ONEGCMAX"
-Param("instance/random/rand4/GRAPH_60_0.80_4.col", "outrel/ONEGCMAX4.txt", "ONEGCMAX")
-instance/random/rand4/GRAPH_60_0.80_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_60_0.80_4.col" "outrel/ONEGCDMAX4.txt" "ONEGCDMAX"
-Param("instance/random/rand4/GRAPH_60_0.80_4.col", "outrel/ONEGCDMAX4.txt", "ONEGCDMAX")
-instance/random/rand4/GRAPH_60_0.80_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_60_0.90_4.col" "outrel/ASS4.txt" "ASS"
-Param("instance/random/rand4/GRAPH_60_0.90_4.col", "outrel/ASS4.txt", "ASS")
-instance/random/rand4/GRAPH_60_0.90_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_60_0.90_4.col" "outrel/ASSMIN4.txt" "ASSMIN"
-Param("instance/random/rand4/GRAPH_60_0.90_4.col", "outrel/ASSMIN4.txt", "ASSMIN")
-instance/random/rand4/GRAPH_60_0.90_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_60_0.90_4.col" "outrel/ASSDMAX4.txt" "ASSDMAX"
-Param("instance/random/rand4/GRAPH_60_0.90_4.col", "outrel/ASSDMAX4.txt", "ASSDMAX")
-instance/random/rand4/GRAPH_60_0.90_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_60_0.90_4.col" "outrel/CSEQ4.txt" "CSEQ"
-Param("instance/random/rand4/GRAPH_60_0.90_4.col", "outrel/CSEQ4.txt", "CSEQ")
-instance/random/rand4/GRAPH_60_0.90_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_60_0.90_4.col" "outrel/ONECMAX4.txt" "ONECMAX"
-Param("instance/random/rand4/GRAPH_60_0.90_4.col", "outrel/ONECMAX4.txt", "ONECMAX")
-instance/random/rand4/GRAPH_60_0.90_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_60_0.90_4.col" "outrel/ONECDMAX4.txt" "ONECDMAX"
-Param("instance/random/rand4/GRAPH_60_0.90_4.col", "outrel/ONECDMAX4.txt", "ONECDMAX")
-instance/random/rand4/GRAPH_60_0.90_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_60_0.90_4.col" "outrel/GCSEQ4.txt" "GCSEQ"
-Param("instance/random/rand4/GRAPH_60_0.90_4.col", "outrel/GCSEQ4.txt", "GCSEQ")
-instance/random/rand4/GRAPH_60_0.90_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_60_0.90_4.col" "outrel/ONEGCMAX4.txt" "ONEGCMAX"
-Param("instance/random/rand4/GRAPH_60_0.90_4.col", "outrel/ONEGCMAX4.txt", "ONEGCMAX")
-instance/random/rand4/GRAPH_60_0.90_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_60_0.90_4.col" "outrel/ONEGCDMAX4.txt" "ONEGCDMAX"
-Param("instance/random/rand4/GRAPH_60_0.90_4.col", "outrel/ONEGCDMAX4.txt", "ONEGCDMAX")
-instance/random/rand4/GRAPH_60_0.90_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_70_0.10_4.col" "outrel/ASS4.txt" "ASS"
-Param("instance/random/rand4/GRAPH_70_0.10_4.col", "outrel/ASS4.txt", "ASS")
-instance/random/rand4/GRAPH_70_0.10_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_70_0.10_4.col" "outrel/ASSMIN4.txt" "ASSMIN"
-Param("instance/random/rand4/GRAPH_70_0.10_4.col", "outrel/ASSMIN4.txt", "ASSMIN")
-instance/random/rand4/GRAPH_70_0.10_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_70_0.10_4.col" "outrel/ASSDMAX4.txt" "ASSDMAX"
-Param("instance/random/rand4/GRAPH_70_0.10_4.col", "outrel/ASSDMAX4.txt", "ASSDMAX")
-instance/random/rand4/GRAPH_70_0.10_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_70_0.10_4.col" "outrel/CSEQ4.txt" "CSEQ"
-Param("instance/random/rand4/GRAPH_70_0.10_4.col", "outrel/CSEQ4.txt", "CSEQ")
-instance/random/rand4/GRAPH_70_0.10_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_70_0.10_4.col" "outrel/ONECMAX4.txt" "ONECMAX"
-Param("instance/random/rand4/GRAPH_70_0.10_4.col", "outrel/ONECMAX4.txt", "ONECMAX")
-instance/random/rand4/GRAPH_70_0.10_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_70_0.10_4.col" "outrel/ONECDMAX4.txt" "ONECDMAX"
-Param("instance/random/rand4/GRAPH_70_0.10_4.col", "outrel/ONECDMAX4.txt", "ONECDMAX")
-instance/random/rand4/GRAPH_70_0.10_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_70_0.10_4.col" "outrel/GCSEQ4.txt" "GCSEQ"
-Param("instance/random/rand4/GRAPH_70_0.10_4.col", "outrel/GCSEQ4.txt", "GCSEQ")
-instance/random/rand4/GRAPH_70_0.10_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_70_0.10_4.col" "outrel/ONEGCMAX4.txt" "ONEGCMAX"
-Param("instance/random/rand4/GRAPH_70_0.10_4.col", "outrel/ONEGCMAX4.txt", "ONEGCMAX")
-instance/random/rand4/GRAPH_70_0.10_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_70_0.10_4.col" "outrel/ONEGCDMAX4.txt" "ONEGCDMAX"
-Param("instance/random/rand4/GRAPH_70_0.10_4.col", "outrel/ONEGCDMAX4.txt", "ONEGCDMAX")
-instance/random/rand4/GRAPH_70_0.10_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_70_0.20_4.col" "outrel/ASS4.txt" "ASS"
-Param("instance/random/rand4/GRAPH_70_0.20_4.col", "outrel/ASS4.txt", "ASS")
-instance/random/rand4/GRAPH_70_0.20_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_70_0.20_4.col" "outrel/ASSMIN4.txt" "ASSMIN"
-Param("instance/random/rand4/GRAPH_70_0.20_4.col", "outrel/ASSMIN4.txt", "ASSMIN")
-instance/random/rand4/GRAPH_70_0.20_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_70_0.20_4.col" "outrel/ASSDMAX4.txt" "ASSDMAX"
-Param("instance/random/rand4/GRAPH_70_0.20_4.col", "outrel/ASSDMAX4.txt", "ASSDMAX")
-instance/random/rand4/GRAPH_70_0.20_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_70_0.20_4.col" "outrel/CSEQ4.txt" "CSEQ"
-Param("instance/random/rand4/GRAPH_70_0.20_4.col", "outrel/CSEQ4.txt", "CSEQ")
-instance/random/rand4/GRAPH_70_0.20_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_70_0.20_4.col" "outrel/ONECMAX4.txt" "ONECMAX"
-Param("instance/random/rand4/GRAPH_70_0.20_4.col", "outrel/ONECMAX4.txt", "ONECMAX")
-instance/random/rand4/GRAPH_70_0.20_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_70_0.20_4.col" "outrel/ONECDMAX4.txt" "ONECDMAX"
-Param("instance/random/rand4/GRAPH_70_0.20_4.col", "outrel/ONECDMAX4.txt", "ONECDMAX")
-instance/random/rand4/GRAPH_70_0.20_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_70_0.20_4.col" "outrel/GCSEQ4.txt" "GCSEQ"
-Param("instance/random/rand4/GRAPH_70_0.20_4.col", "outrel/GCSEQ4.txt", "GCSEQ")
-instance/random/rand4/GRAPH_70_0.20_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_70_0.20_4.col" "outrel/ONEGCMAX4.txt" "ONEGCMAX"
-Param("instance/random/rand4/GRAPH_70_0.20_4.col", "outrel/ONEGCMAX4.txt", "ONEGCMAX")
-instance/random/rand4/GRAPH_70_0.20_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_70_0.20_4.col" "outrel/ONEGCDMAX4.txt" "ONEGCDMAX"
-Param("instance/random/rand4/GRAPH_70_0.20_4.col", "outrel/ONEGCDMAX4.txt", "ONEGCDMAX")
-instance/random/rand4/GRAPH_70_0.20_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_70_0.30_4.col" "outrel/ASS4.txt" "ASS"
-Param("instance/random/rand4/GRAPH_70_0.30_4.col", "outrel/ASS4.txt", "ASS")
-instance/random/rand4/GRAPH_70_0.30_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_70_0.30_4.col" "outrel/ASSMIN4.txt" "ASSMIN"
-Param("instance/random/rand4/GRAPH_70_0.30_4.col", "outrel/ASSMIN4.txt", "ASSMIN")
-instance/random/rand4/GRAPH_70_0.30_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_70_0.30_4.col" "outrel/ASSDMAX4.txt" "ASSDMAX"
-Param("instance/random/rand4/GRAPH_70_0.30_4.col", "outrel/ASSDMAX4.txt", "ASSDMAX")
-instance/random/rand4/GRAPH_70_0.30_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_70_0.30_4.col" "outrel/CSEQ4.txt" "CSEQ"
-Param("instance/random/rand4/GRAPH_70_0.30_4.col", "outrel/CSEQ4.txt", "CSEQ")
-instance/random/rand4/GRAPH_70_0.30_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_70_0.30_4.col" "outrel/ONECMAX4.txt" "ONECMAX"
-Param("instance/random/rand4/GRAPH_70_0.30_4.col", "outrel/ONECMAX4.txt", "ONECMAX")
-instance/random/rand4/GRAPH_70_0.30_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_70_0.30_4.col" "outrel/ONECDMAX4.txt" "ONECDMAX"
-Param("instance/random/rand4/GRAPH_70_0.30_4.col", "outrel/ONECDMAX4.txt", "ONECDMAX")
-instance/random/rand4/GRAPH_70_0.30_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_70_0.30_4.col" "outrel/GCSEQ4.txt" "GCSEQ"
-Param("instance/random/rand4/GRAPH_70_0.30_4.col", "outrel/GCSEQ4.txt", "GCSEQ")
-instance/random/rand4/GRAPH_70_0.30_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_70_0.30_4.col" "outrel/ONEGCMAX4.txt" "ONEGCMAX"
-Param("instance/random/rand4/GRAPH_70_0.30_4.col", "outrel/ONEGCMAX4.txt", "ONEGCMAX")
-instance/random/rand4/GRAPH_70_0.30_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_70_0.30_4.col" "outrel/ONEGCDMAX4.txt" "ONEGCDMAX"
-Param("instance/random/rand4/GRAPH_70_0.30_4.col", "outrel/ONEGCDMAX4.txt", "ONEGCDMAX")
-instance/random/rand4/GRAPH_70_0.30_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_70_0.40_4.col" "outrel/ASS4.txt" "ASS"
-Param("instance/random/rand4/GRAPH_70_0.40_4.col", "outrel/ASS4.txt", "ASS")
-instance/random/rand4/GRAPH_70_0.40_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_70_0.40_4.col" "outrel/ASSMIN4.txt" "ASSMIN"
-Param("instance/random/rand4/GRAPH_70_0.40_4.col", "outrel/ASSMIN4.txt", "ASSMIN")
-instance/random/rand4/GRAPH_70_0.40_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_70_0.40_4.col" "outrel/ASSDMAX4.txt" "ASSDMAX"
-Param("instance/random/rand4/GRAPH_70_0.40_4.col", "outrel/ASSDMAX4.txt", "ASSDMAX")
-instance/random/rand4/GRAPH_70_0.40_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_70_0.40_4.col" "outrel/CSEQ4.txt" "CSEQ"
-Param("instance/random/rand4/GRAPH_70_0.40_4.col", "outrel/CSEQ4.txt", "CSEQ")
-instance/random/rand4/GRAPH_70_0.40_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_70_0.40_4.col" "outrel/ONECMAX4.txt" "ONECMAX"
-Param("instance/random/rand4/GRAPH_70_0.40_4.col", "outrel/ONECMAX4.txt", "ONECMAX")
-instance/random/rand4/GRAPH_70_0.40_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_70_0.40_4.col" "outrel/ONECDMAX4.txt" "ONECDMAX"
-Param("instance/random/rand4/GRAPH_70_0.40_4.col", "outrel/ONECDMAX4.txt", "ONECDMAX")
-instance/random/rand4/GRAPH_70_0.40_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_70_0.40_4.col" "outrel/GCSEQ4.txt" "GCSEQ"
-Param("instance/random/rand4/GRAPH_70_0.40_4.col", "outrel/GCSEQ4.txt", "GCSEQ")
-instance/random/rand4/GRAPH_70_0.40_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_70_0.40_4.col" "outrel/ONEGCMAX4.txt" "ONEGCMAX"
-Param("instance/random/rand4/GRAPH_70_0.40_4.col", "outrel/ONEGCMAX4.txt", "ONEGCMAX")
-instance/random/rand4/GRAPH_70_0.40_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_70_0.40_4.col" "outrel/ONEGCDMAX4.txt" "ONEGCDMAX"
-Param("instance/random/rand4/GRAPH_70_0.40_4.col", "outrel/ONEGCDMAX4.txt", "ONEGCDMAX")
-instance/random/rand4/GRAPH_70_0.40_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_70_0.50_4.col" "outrel/ASS4.txt" "ASS"
-Param("instance/random/rand4/GRAPH_70_0.50_4.col", "outrel/ASS4.txt", "ASS")
-instance/random/rand4/GRAPH_70_0.50_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_70_0.50_4.col" "outrel/ASSMIN4.txt" "ASSMIN"
-Param("instance/random/rand4/GRAPH_70_0.50_4.col", "outrel/ASSMIN4.txt", "ASSMIN")
-instance/random/rand4/GRAPH_70_0.50_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_70_0.50_4.col" "outrel/ASSDMAX4.txt" "ASSDMAX"
-Param("instance/random/rand4/GRAPH_70_0.50_4.col", "outrel/ASSDMAX4.txt", "ASSDMAX")
-instance/random/rand4/GRAPH_70_0.50_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_70_0.50_4.col" "outrel/CSEQ4.txt" "CSEQ"
-Param("instance/random/rand4/GRAPH_70_0.50_4.col", "outrel/CSEQ4.txt", "CSEQ")
-instance/random/rand4/GRAPH_70_0.50_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_70_0.50_4.col" "outrel/ONECMAX4.txt" "ONECMAX"
-Param("instance/random/rand4/GRAPH_70_0.50_4.col", "outrel/ONECMAX4.txt", "ONECMAX")
-instance/random/rand4/GRAPH_70_0.50_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_70_0.50_4.col" "outrel/ONECDMAX4.txt" "ONECDMAX"
-Param("instance/random/rand4/GRAPH_70_0.50_4.col", "outrel/ONECDMAX4.txt", "ONECDMAX")
-instance/random/rand4/GRAPH_70_0.50_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_70_0.50_4.col" "outrel/GCSEQ4.txt" "GCSEQ"
-Param("instance/random/rand4/GRAPH_70_0.50_4.col", "outrel/GCSEQ4.txt", "GCSEQ")
-instance/random/rand4/GRAPH_70_0.50_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_70_0.50_4.col" "outrel/ONEGCMAX4.txt" "ONEGCMAX"
-Param("instance/random/rand4/GRAPH_70_0.50_4.col", "outrel/ONEGCMAX4.txt", "ONEGCMAX")
-instance/random/rand4/GRAPH_70_0.50_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_70_0.50_4.col" "outrel/ONEGCDMAX4.txt" "ONEGCDMAX"
-Param("instance/random/rand4/GRAPH_70_0.50_4.col", "outrel/ONEGCDMAX4.txt", "ONEGCDMAX")
-instance/random/rand4/GRAPH_70_0.50_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_70_0.5_4.col" "outrel/ASS4.txt" "ASS"
-Param("instance/random/rand4/GRAPH_70_0.5_4.col", "outrel/ASS4.txt", "ASS")
-instance/random/rand4/GRAPH_70_0.5_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_70_0.5_4.col" "outrel/ASSMIN4.txt" "ASSMIN"
-Param("instance/random/rand4/GRAPH_70_0.5_4.col", "outrel/ASSMIN4.txt", "ASSMIN")
-instance/random/rand4/GRAPH_70_0.5_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_70_0.5_4.col" "outrel/ASSDMAX4.txt" "ASSDMAX"
-Param("instance/random/rand4/GRAPH_70_0.5_4.col", "outrel/ASSDMAX4.txt", "ASSDMAX")
-instance/random/rand4/GRAPH_70_0.5_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_70_0.5_4.col" "outrel/CSEQ4.txt" "CSEQ"
-Param("instance/random/rand4/GRAPH_70_0.5_4.col", "outrel/CSEQ4.txt", "CSEQ")
-instance/random/rand4/GRAPH_70_0.5_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_70_0.5_4.col" "outrel/ONECMAX4.txt" "ONECMAX"
-Param("instance/random/rand4/GRAPH_70_0.5_4.col", "outrel/ONECMAX4.txt", "ONECMAX")
-instance/random/rand4/GRAPH_70_0.5_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_70_0.5_4.col" "outrel/ONECDMAX4.txt" "ONECDMAX"
-Param("instance/random/rand4/GRAPH_70_0.5_4.col", "outrel/ONECDMAX4.txt", "ONECDMAX")
-instance/random/rand4/GRAPH_70_0.5_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_70_0.5_4.col" "outrel/GCSEQ4.txt" "GCSEQ"
-Param("instance/random/rand4/GRAPH_70_0.5_4.col", "outrel/GCSEQ4.txt", "GCSEQ")
-instance/random/rand4/GRAPH_70_0.5_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_70_0.5_4.col" "outrel/ONEGCMAX4.txt" "ONEGCMAX"
-Param("instance/random/rand4/GRAPH_70_0.5_4.col", "outrel/ONEGCMAX4.txt", "ONEGCMAX")
-instance/random/rand4/GRAPH_70_0.5_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_70_0.5_4.col" "outrel/ONEGCDMAX4.txt" "ONEGCDMAX"
-Param("instance/random/rand4/GRAPH_70_0.5_4.col", "outrel/ONEGCDMAX4.txt", "ONEGCDMAX")
-instance/random/rand4/GRAPH_70_0.5_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_70_0.60_4.col" "outrel/ASS4.txt" "ASS"
-Param("instance/random/rand4/GRAPH_70_0.60_4.col", "outrel/ASS4.txt", "ASS")
-instance/random/rand4/GRAPH_70_0.60_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_70_0.60_4.col" "outrel/ASSMIN4.txt" "ASSMIN"
-Param("instance/random/rand4/GRAPH_70_0.60_4.col", "outrel/ASSMIN4.txt", "ASSMIN")
-instance/random/rand4/GRAPH_70_0.60_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_70_0.60_4.col" "outrel/ASSDMAX4.txt" "ASSDMAX"
-Param("instance/random/rand4/GRAPH_70_0.60_4.col", "outrel/ASSDMAX4.txt", "ASSDMAX")
-instance/random/rand4/GRAPH_70_0.60_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_70_0.60_4.col" "outrel/CSEQ4.txt" "CSEQ"
-Param("instance/random/rand4/GRAPH_70_0.60_4.col", "outrel/CSEQ4.txt", "CSEQ")
-instance/random/rand4/GRAPH_70_0.60_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_70_0.60_4.col" "outrel/ONECMAX4.txt" "ONECMAX"
-Param("instance/random/rand4/GRAPH_70_0.60_4.col", "outrel/ONECMAX4.txt", "ONECMAX")
-instance/random/rand4/GRAPH_70_0.60_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_70_0.60_4.col" "outrel/ONECDMAX4.txt" "ONECDMAX"
-Param("instance/random/rand4/GRAPH_70_0.60_4.col", "outrel/ONECDMAX4.txt", "ONECDMAX")
-instance/random/rand4/GRAPH_70_0.60_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_70_0.60_4.col" "outrel/GCSEQ4.txt" "GCSEQ"
-Param("instance/random/rand4/GRAPH_70_0.60_4.col", "outrel/GCSEQ4.txt", "GCSEQ")
-instance/random/rand4/GRAPH_70_0.60_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_70_0.60_4.col" "outrel/ONEGCMAX4.txt" "ONEGCMAX"
-Param("instance/random/rand4/GRAPH_70_0.60_4.col", "outrel/ONEGCMAX4.txt", "ONEGCMAX")
-instance/random/rand4/GRAPH_70_0.60_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_70_0.60_4.col" "outrel/ONEGCDMAX4.txt" "ONEGCDMAX"
-Param("instance/random/rand4/GRAPH_70_0.60_4.col", "outrel/ONEGCDMAX4.txt", "ONEGCDMAX")
-instance/random/rand4/GRAPH_70_0.60_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_70_0.70_4.col" "outrel/ASS4.txt" "ASS"
-Param("instance/random/rand4/GRAPH_70_0.70_4.col", "outrel/ASS4.txt", "ASS")
-instance/random/rand4/GRAPH_70_0.70_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_70_0.70_4.col" "outrel/ASSMIN4.txt" "ASSMIN"
-Param("instance/random/rand4/GRAPH_70_0.70_4.col", "outrel/ASSMIN4.txt", "ASSMIN")
-instance/random/rand4/GRAPH_70_0.70_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_70_0.70_4.col" "outrel/ASSDMAX4.txt" "ASSDMAX"
-Param("instance/random/rand4/GRAPH_70_0.70_4.col", "outrel/ASSDMAX4.txt", "ASSDMAX")
-instance/random/rand4/GRAPH_70_0.70_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_70_0.70_4.col" "outrel/CSEQ4.txt" "CSEQ"
-Param("instance/random/rand4/GRAPH_70_0.70_4.col", "outrel/CSEQ4.txt", "CSEQ")
-instance/random/rand4/GRAPH_70_0.70_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_70_0.70_4.col" "outrel/ONECMAX4.txt" "ONECMAX"
-Param("instance/random/rand4/GRAPH_70_0.70_4.col", "outrel/ONECMAX4.txt", "ONECMAX")
-instance/random/rand4/GRAPH_70_0.70_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_70_0.70_4.col" "outrel/ONECDMAX4.txt" "ONECDMAX"
-Param("instance/random/rand4/GRAPH_70_0.70_4.col", "outrel/ONECDMAX4.txt", "ONECDMAX")
-instance/random/rand4/GRAPH_70_0.70_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_70_0.70_4.col" "outrel/GCSEQ4.txt" "GCSEQ"
-Param("instance/random/rand4/GRAPH_70_0.70_4.col", "outrel/GCSEQ4.txt", "GCSEQ")
-instance/random/rand4/GRAPH_70_0.70_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_70_0.70_4.col" "outrel/ONEGCMAX4.txt" "ONEGCMAX"
-Param("instance/random/rand4/GRAPH_70_0.70_4.col", "outrel/ONEGCMAX4.txt", "ONEGCMAX")
-instance/random/rand4/GRAPH_70_0.70_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_70_0.70_4.col" "outrel/ONEGCDMAX4.txt" "ONEGCDMAX"
-Param("instance/random/rand4/GRAPH_70_0.70_4.col", "outrel/ONEGCDMAX4.txt", "ONEGCDMAX")
-instance/random/rand4/GRAPH_70_0.70_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_70_0.80_4.col" "outrel/ASS4.txt" "ASS"
-Param("instance/random/rand4/GRAPH_70_0.80_4.col", "outrel/ASS4.txt", "ASS")
-instance/random/rand4/GRAPH_70_0.80_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_70_0.80_4.col" "outrel/ASSMIN4.txt" "ASSMIN"
-Param("instance/random/rand4/GRAPH_70_0.80_4.col", "outrel/ASSMIN4.txt", "ASSMIN")
-instance/random/rand4/GRAPH_70_0.80_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_70_0.80_4.col" "outrel/ASSDMAX4.txt" "ASSDMAX"
-Param("instance/random/rand4/GRAPH_70_0.80_4.col", "outrel/ASSDMAX4.txt", "ASSDMAX")
-instance/random/rand4/GRAPH_70_0.80_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_70_0.80_4.col" "outrel/CSEQ4.txt" "CSEQ"
-Param("instance/random/rand4/GRAPH_70_0.80_4.col", "outrel/CSEQ4.txt", "CSEQ")
-instance/random/rand4/GRAPH_70_0.80_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_70_0.80_4.col" "outrel/ONECMAX4.txt" "ONECMAX"
-Param("instance/random/rand4/GRAPH_70_0.80_4.col", "outrel/ONECMAX4.txt", "ONECMAX")
-instance/random/rand4/GRAPH_70_0.80_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_70_0.80_4.col" "outrel/ONECDMAX4.txt" "ONECDMAX"
-Param("instance/random/rand4/GRAPH_70_0.80_4.col", "outrel/ONECDMAX4.txt", "ONECDMAX")
-instance/random/rand4/GRAPH_70_0.80_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_70_0.80_4.col" "outrel/GCSEQ4.txt" "GCSEQ"
-Param("instance/random/rand4/GRAPH_70_0.80_4.col", "outrel/GCSEQ4.txt", "GCSEQ")
-instance/random/rand4/GRAPH_70_0.80_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_70_0.80_4.col" "outrel/ONEGCMAX4.txt" "ONEGCMAX"
-Param("instance/random/rand4/GRAPH_70_0.80_4.col", "outrel/ONEGCMAX4.txt", "ONEGCMAX")
-instance/random/rand4/GRAPH_70_0.80_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_70_0.80_4.col" "outrel/ONEGCDMAX4.txt" "ONEGCDMAX"
-Param("instance/random/rand4/GRAPH_70_0.80_4.col", "outrel/ONEGCDMAX4.txt", "ONEGCDMAX")
-instance/random/rand4/GRAPH_70_0.80_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_70_0.90_4.col" "outrel/ASS4.txt" "ASS"
-Param("instance/random/rand4/GRAPH_70_0.90_4.col", "outrel/ASS4.txt", "ASS")
-instance/random/rand4/GRAPH_70_0.90_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_70_0.90_4.col" "outrel/ASSMIN4.txt" "ASSMIN"
-Param("instance/random/rand4/GRAPH_70_0.90_4.col", "outrel/ASSMIN4.txt", "ASSMIN")
-instance/random/rand4/GRAPH_70_0.90_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_70_0.90_4.col" "outrel/ASSDMAX4.txt" "ASSDMAX"
-Param("instance/random/rand4/GRAPH_70_0.90_4.col", "outrel/ASSDMAX4.txt", "ASSDMAX")
-instance/random/rand4/GRAPH_70_0.90_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_70_0.90_4.col" "outrel/CSEQ4.txt" "CSEQ"
-Param("instance/random/rand4/GRAPH_70_0.90_4.col", "outrel/CSEQ4.txt", "CSEQ")
-instance/random/rand4/GRAPH_70_0.90_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_70_0.90_4.col" "outrel/ONECMAX4.txt" "ONECMAX"
-Param("instance/random/rand4/GRAPH_70_0.90_4.col", "outrel/ONECMAX4.txt", "ONECMAX")
-instance/random/rand4/GRAPH_70_0.90_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_70_0.90_4.col" "outrel/ONECDMAX4.txt" "ONECDMAX"
-Param("instance/random/rand4/GRAPH_70_0.90_4.col", "outrel/ONECDMAX4.txt", "ONECDMAX")
-instance/random/rand4/GRAPH_70_0.90_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_70_0.90_4.col" "outrel/GCSEQ4.txt" "GCSEQ"
-Param("instance/random/rand4/GRAPH_70_0.90_4.col", "outrel/GCSEQ4.txt", "GCSEQ")
-instance/random/rand4/GRAPH_70_0.90_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_70_0.90_4.col" "outrel/ONEGCMAX4.txt" "ONEGCMAX"
-Param("instance/random/rand4/GRAPH_70_0.90_4.col", "outrel/ONEGCMAX4.txt", "ONEGCMAX")
-instance/random/rand4/GRAPH_70_0.90_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_70_0.90_4.col" "outrel/ONEGCDMAX4.txt" "ONEGCDMAX"
-Param("instance/random/rand4/GRAPH_70_0.90_4.col", "outrel/ONEGCDMAX4.txt", "ONEGCDMAX")
-instance/random/rand4/GRAPH_70_0.90_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_80_0.10_4.col" "outrel/ASS4.txt" "ASS"
-Param("instance/random/rand4/GRAPH_80_0.10_4.col", "outrel/ASS4.txt", "ASS")
-instance/random/rand4/GRAPH_80_0.10_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_80_0.10_4.col" "outrel/ASSMIN4.txt" "ASSMIN"
-Param("instance/random/rand4/GRAPH_80_0.10_4.col", "outrel/ASSMIN4.txt", "ASSMIN")
-instance/random/rand4/GRAPH_80_0.10_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_80_0.10_4.col" "outrel/ASSDMAX4.txt" "ASSDMAX"
-Param("instance/random/rand4/GRAPH_80_0.10_4.col", "outrel/ASSDMAX4.txt", "ASSDMAX")
-instance/random/rand4/GRAPH_80_0.10_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_80_0.10_4.col" "outrel/CSEQ4.txt" "CSEQ"
-Param("instance/random/rand4/GRAPH_80_0.10_4.col", "outrel/CSEQ4.txt", "CSEQ")
-instance/random/rand4/GRAPH_80_0.10_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_80_0.10_4.col" "outrel/ONECMAX4.txt" "ONECMAX"
-Param("instance/random/rand4/GRAPH_80_0.10_4.col", "outrel/ONECMAX4.txt", "ONECMAX")
-instance/random/rand4/GRAPH_80_0.10_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_80_0.10_4.col" "outrel/ONECDMAX4.txt" "ONECDMAX"
-Param("instance/random/rand4/GRAPH_80_0.10_4.col", "outrel/ONECDMAX4.txt", "ONECDMAX")
-instance/random/rand4/GRAPH_80_0.10_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_80_0.10_4.col" "outrel/GCSEQ4.txt" "GCSEQ"
-Param("instance/random/rand4/GRAPH_80_0.10_4.col", "outrel/GCSEQ4.txt", "GCSEQ")
-instance/random/rand4/GRAPH_80_0.10_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_80_0.10_4.col" "outrel/ONEGCMAX4.txt" "ONEGCMAX"
-Param("instance/random/rand4/GRAPH_80_0.10_4.col", "outrel/ONEGCMAX4.txt", "ONEGCMAX")
-instance/random/rand4/GRAPH_80_0.10_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_80_0.10_4.col" "outrel/ONEGCDMAX4.txt" "ONEGCDMAX"
-Param("instance/random/rand4/GRAPH_80_0.10_4.col", "outrel/ONEGCDMAX4.txt", "ONEGCDMAX")
-instance/random/rand4/GRAPH_80_0.10_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_80_0.20_4.col" "outrel/ASS4.txt" "ASS"
-Param("instance/random/rand4/GRAPH_80_0.20_4.col", "outrel/ASS4.txt", "ASS")
-instance/random/rand4/GRAPH_80_0.20_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_80_0.20_4.col" "outrel/ASSMIN4.txt" "ASSMIN"
-Param("instance/random/rand4/GRAPH_80_0.20_4.col", "outrel/ASSMIN4.txt", "ASSMIN")
-instance/random/rand4/GRAPH_80_0.20_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_80_0.20_4.col" "outrel/ASSDMAX4.txt" "ASSDMAX"
-Param("instance/random/rand4/GRAPH_80_0.20_4.col", "outrel/ASSDMAX4.txt", "ASSDMAX")
-instance/random/rand4/GRAPH_80_0.20_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_80_0.20_4.col" "outrel/CSEQ4.txt" "CSEQ"
-Param("instance/random/rand4/GRAPH_80_0.20_4.col", "outrel/CSEQ4.txt", "CSEQ")
-instance/random/rand4/GRAPH_80_0.20_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_80_0.20_4.col" "outrel/ONECMAX4.txt" "ONECMAX"
-Param("instance/random/rand4/GRAPH_80_0.20_4.col", "outrel/ONECMAX4.txt", "ONECMAX")
-instance/random/rand4/GRAPH_80_0.20_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_80_0.20_4.col" "outrel/ONECDMAX4.txt" "ONECDMAX"
-Param("instance/random/rand4/GRAPH_80_0.20_4.col", "outrel/ONECDMAX4.txt", "ONECDMAX")
-instance/random/rand4/GRAPH_80_0.20_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_80_0.20_4.col" "outrel/GCSEQ4.txt" "GCSEQ"
-Param("instance/random/rand4/GRAPH_80_0.20_4.col", "outrel/GCSEQ4.txt", "GCSEQ")
-instance/random/rand4/GRAPH_80_0.20_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_80_0.20_4.col" "outrel/ONEGCMAX4.txt" "ONEGCMAX"
-Param("instance/random/rand4/GRAPH_80_0.20_4.col", "outrel/ONEGCMAX4.txt", "ONEGCMAX")
-instance/random/rand4/GRAPH_80_0.20_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_80_0.20_4.col" "outrel/ONEGCDMAX4.txt" "ONEGCDMAX"
-Param("instance/random/rand4/GRAPH_80_0.20_4.col", "outrel/ONEGCDMAX4.txt", "ONEGCDMAX")
-instance/random/rand4/GRAPH_80_0.20_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_80_0.30_4.col" "outrel/ASS4.txt" "ASS"
-Param("instance/random/rand4/GRAPH_80_0.30_4.col", "outrel/ASS4.txt", "ASS")
-instance/random/rand4/GRAPH_80_0.30_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_80_0.30_4.col" "outrel/ASSMIN4.txt" "ASSMIN"
-Param("instance/random/rand4/GRAPH_80_0.30_4.col", "outrel/ASSMIN4.txt", "ASSMIN")
-instance/random/rand4/GRAPH_80_0.30_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_80_0.30_4.col" "outrel/ASSDMAX4.txt" "ASSDMAX"
-Param("instance/random/rand4/GRAPH_80_0.30_4.col", "outrel/ASSDMAX4.txt", "ASSDMAX")
-instance/random/rand4/GRAPH_80_0.30_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_80_0.30_4.col" "outrel/CSEQ4.txt" "CSEQ"
-Param("instance/random/rand4/GRAPH_80_0.30_4.col", "outrel/CSEQ4.txt", "CSEQ")
-instance/random/rand4/GRAPH_80_0.30_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_80_0.30_4.col" "outrel/ONECMAX4.txt" "ONECMAX"
-Param("instance/random/rand4/GRAPH_80_0.30_4.col", "outrel/ONECMAX4.txt", "ONECMAX")
-instance/random/rand4/GRAPH_80_0.30_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_80_0.30_4.col" "outrel/ONECDMAX4.txt" "ONECDMAX"
-Param("instance/random/rand4/GRAPH_80_0.30_4.col", "outrel/ONECDMAX4.txt", "ONECDMAX")
-instance/random/rand4/GRAPH_80_0.30_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_80_0.30_4.col" "outrel/GCSEQ4.txt" "GCSEQ"
-Param("instance/random/rand4/GRAPH_80_0.30_4.col", "outrel/GCSEQ4.txt", "GCSEQ")
-instance/random/rand4/GRAPH_80_0.30_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_80_0.30_4.col" "outrel/ONEGCMAX4.txt" "ONEGCMAX"
-Param("instance/random/rand4/GRAPH_80_0.30_4.col", "outrel/ONEGCMAX4.txt", "ONEGCMAX")
-instance/random/rand4/GRAPH_80_0.30_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_80_0.30_4.col" "outrel/ONEGCDMAX4.txt" "ONEGCDMAX"
-Param("instance/random/rand4/GRAPH_80_0.30_4.col", "outrel/ONEGCDMAX4.txt", "ONEGCDMAX")
-instance/random/rand4/GRAPH_80_0.30_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_80_0.40_4.col" "outrel/ASS4.txt" "ASS"
-Param("instance/random/rand4/GRAPH_80_0.40_4.col", "outrel/ASS4.txt", "ASS")
-instance/random/rand4/GRAPH_80_0.40_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_80_0.40_4.col" "outrel/ASSMIN4.txt" "ASSMIN"
-Param("instance/random/rand4/GRAPH_80_0.40_4.col", "outrel/ASSMIN4.txt", "ASSMIN")
-instance/random/rand4/GRAPH_80_0.40_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_80_0.40_4.col" "outrel/ASSDMAX4.txt" "ASSDMAX"
-Param("instance/random/rand4/GRAPH_80_0.40_4.col", "outrel/ASSDMAX4.txt", "ASSDMAX")
-instance/random/rand4/GRAPH_80_0.40_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_80_0.40_4.col" "outrel/CSEQ4.txt" "CSEQ"
-Param("instance/random/rand4/GRAPH_80_0.40_4.col", "outrel/CSEQ4.txt", "CSEQ")
-instance/random/rand4/GRAPH_80_0.40_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_80_0.40_4.col" "outrel/ONECMAX4.txt" "ONECMAX"
-Param("instance/random/rand4/GRAPH_80_0.40_4.col", "outrel/ONECMAX4.txt", "ONECMAX")
-instance/random/rand4/GRAPH_80_0.40_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_80_0.40_4.col" "outrel/ONECDMAX4.txt" "ONECDMAX"
-Param("instance/random/rand4/GRAPH_80_0.40_4.col", "outrel/ONECDMAX4.txt", "ONECDMAX")
-instance/random/rand4/GRAPH_80_0.40_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_80_0.40_4.col" "outrel/GCSEQ4.txt" "GCSEQ"
-Param("instance/random/rand4/GRAPH_80_0.40_4.col", "outrel/GCSEQ4.txt", "GCSEQ")
-instance/random/rand4/GRAPH_80_0.40_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_80_0.40_4.col" "outrel/ONEGCMAX4.txt" "ONEGCMAX"
-Param("instance/random/rand4/GRAPH_80_0.40_4.col", "outrel/ONEGCMAX4.txt", "ONEGCMAX")
-instance/random/rand4/GRAPH_80_0.40_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_80_0.40_4.col" "outrel/ONEGCDMAX4.txt" "ONEGCDMAX"
-Param("instance/random/rand4/GRAPH_80_0.40_4.col", "outrel/ONEGCDMAX4.txt", "ONEGCDMAX")
-instance/random/rand4/GRAPH_80_0.40_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_80_0.50_4.col" "outrel/ASS4.txt" "ASS"
-Param("instance/random/rand4/GRAPH_80_0.50_4.col", "outrel/ASS4.txt", "ASS")
-instance/random/rand4/GRAPH_80_0.50_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_80_0.50_4.col" "outrel/ASSMIN4.txt" "ASSMIN"
-Param("instance/random/rand4/GRAPH_80_0.50_4.col", "outrel/ASSMIN4.txt", "ASSMIN")
-instance/random/rand4/GRAPH_80_0.50_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_80_0.50_4.col" "outrel/ASSDMAX4.txt" "ASSDMAX"
-Param("instance/random/rand4/GRAPH_80_0.50_4.col", "outrel/ASSDMAX4.txt", "ASSDMAX")
-instance/random/rand4/GRAPH_80_0.50_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_80_0.50_4.col" "outrel/CSEQ4.txt" "CSEQ"
-Param("instance/random/rand4/GRAPH_80_0.50_4.col", "outrel/CSEQ4.txt", "CSEQ")
-instance/random/rand4/GRAPH_80_0.50_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_80_0.50_4.col" "outrel/ONECMAX4.txt" "ONECMAX"
-Param("instance/random/rand4/GRAPH_80_0.50_4.col", "outrel/ONECMAX4.txt", "ONECMAX")
-instance/random/rand4/GRAPH_80_0.50_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_80_0.50_4.col" "outrel/ONECDMAX4.txt" "ONECDMAX"
-Param("instance/random/rand4/GRAPH_80_0.50_4.col", "outrel/ONECDMAX4.txt", "ONECDMAX")
-instance/random/rand4/GRAPH_80_0.50_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_80_0.50_4.col" "outrel/GCSEQ4.txt" "GCSEQ"
-Param("instance/random/rand4/GRAPH_80_0.50_4.col", "outrel/GCSEQ4.txt", "GCSEQ")
-instance/random/rand4/GRAPH_80_0.50_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_80_0.50_4.col" "outrel/ONEGCMAX4.txt" "ONEGCMAX"
-Param("instance/random/rand4/GRAPH_80_0.50_4.col", "outrel/ONEGCMAX4.txt", "ONEGCMAX")
-instance/random/rand4/GRAPH_80_0.50_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_80_0.50_4.col" "outrel/ONEGCDMAX4.txt" "ONEGCDMAX"
-Param("instance/random/rand4/GRAPH_80_0.50_4.col", "outrel/ONEGCDMAX4.txt", "ONEGCDMAX")
-instance/random/rand4/GRAPH_80_0.50_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_80_0.5_4.col" "outrel/ASS4.txt" "ASS"
-Param("instance/random/rand4/GRAPH_80_0.5_4.col", "outrel/ASS4.txt", "ASS")
-instance/random/rand4/GRAPH_80_0.5_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_80_0.5_4.col" "outrel/ASSMIN4.txt" "ASSMIN"
-Param("instance/random/rand4/GRAPH_80_0.5_4.col", "outrel/ASSMIN4.txt", "ASSMIN")
-instance/random/rand4/GRAPH_80_0.5_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_80_0.5_4.col" "outrel/ASSDMAX4.txt" "ASSDMAX"
-Param("instance/random/rand4/GRAPH_80_0.5_4.col", "outrel/ASSDMAX4.txt", "ASSDMAX")
-instance/random/rand4/GRAPH_80_0.5_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_80_0.5_4.col" "outrel/CSEQ4.txt" "CSEQ"
-Param("instance/random/rand4/GRAPH_80_0.5_4.col", "outrel/CSEQ4.txt", "CSEQ")
-instance/random/rand4/GRAPH_80_0.5_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_80_0.5_4.col" "outrel/ONECMAX4.txt" "ONECMAX"
-Param("instance/random/rand4/GRAPH_80_0.5_4.col", "outrel/ONECMAX4.txt", "ONECMAX")
-instance/random/rand4/GRAPH_80_0.5_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_80_0.5_4.col" "outrel/ONECDMAX4.txt" "ONECDMAX"
-Param("instance/random/rand4/GRAPH_80_0.5_4.col", "outrel/ONECDMAX4.txt", "ONECDMAX")
-instance/random/rand4/GRAPH_80_0.5_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_80_0.5_4.col" "outrel/GCSEQ4.txt" "GCSEQ"
-Param("instance/random/rand4/GRAPH_80_0.5_4.col", "outrel/GCSEQ4.txt", "GCSEQ")
-instance/random/rand4/GRAPH_80_0.5_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_80_0.5_4.col" "outrel/ONEGCMAX4.txt" "ONEGCMAX"
-Param("instance/random/rand4/GRAPH_80_0.5_4.col", "outrel/ONEGCMAX4.txt", "ONEGCMAX")
-instance/random/rand4/GRAPH_80_0.5_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_80_0.5_4.col" "outrel/ONEGCDMAX4.txt" "ONEGCDMAX"
-Param("instance/random/rand4/GRAPH_80_0.5_4.col", "outrel/ONEGCDMAX4.txt", "ONEGCDMAX")
-instance/random/rand4/GRAPH_80_0.5_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_80_0.60_4.col" "outrel/ASS4.txt" "ASS"
-Param("instance/random/rand4/GRAPH_80_0.60_4.col", "outrel/ASS4.txt", "ASS")
-instance/random/rand4/GRAPH_80_0.60_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_80_0.60_4.col" "outrel/ASSMIN4.txt" "ASSMIN"
-Param("instance/random/rand4/GRAPH_80_0.60_4.col", "outrel/ASSMIN4.txt", "ASSMIN")
-instance/random/rand4/GRAPH_80_0.60_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_80_0.60_4.col" "outrel/ASSDMAX4.txt" "ASSDMAX"
-Param("instance/random/rand4/GRAPH_80_0.60_4.col", "outrel/ASSDMAX4.txt", "ASSDMAX")
-instance/random/rand4/GRAPH_80_0.60_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_80_0.60_4.col" "outrel/CSEQ4.txt" "CSEQ"
-Param("instance/random/rand4/GRAPH_80_0.60_4.col", "outrel/CSEQ4.txt", "CSEQ")
-instance/random/rand4/GRAPH_80_0.60_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_80_0.60_4.col" "outrel/ONECMAX4.txt" "ONECMAX"
-Param("instance/random/rand4/GRAPH_80_0.60_4.col", "outrel/ONECMAX4.txt", "ONECMAX")
-instance/random/rand4/GRAPH_80_0.60_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_80_0.60_4.col" "outrel/ONECDMAX4.txt" "ONECDMAX"
-Param("instance/random/rand4/GRAPH_80_0.60_4.col", "outrel/ONECDMAX4.txt", "ONECDMAX")
-instance/random/rand4/GRAPH_80_0.60_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_80_0.60_4.col" "outrel/GCSEQ4.txt" "GCSEQ"
-Param("instance/random/rand4/GRAPH_80_0.60_4.col", "outrel/GCSEQ4.txt", "GCSEQ")
-instance/random/rand4/GRAPH_80_0.60_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_80_0.60_4.col" "outrel/ONEGCMAX4.txt" "ONEGCMAX"
-Param("instance/random/rand4/GRAPH_80_0.60_4.col", "outrel/ONEGCMAX4.txt", "ONEGCMAX")
-instance/random/rand4/GRAPH_80_0.60_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_80_0.60_4.col" "outrel/ONEGCDMAX4.txt" "ONEGCDMAX"
-Param("instance/random/rand4/GRAPH_80_0.60_4.col", "outrel/ONEGCDMAX4.txt", "ONEGCDMAX")
-instance/random/rand4/GRAPH_80_0.60_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_80_0.70_4.col" "outrel/ASS4.txt" "ASS"
-Param("instance/random/rand4/GRAPH_80_0.70_4.col", "outrel/ASS4.txt", "ASS")
-instance/random/rand4/GRAPH_80_0.70_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_80_0.70_4.col" "outrel/ASSMIN4.txt" "ASSMIN"
-Param("instance/random/rand4/GRAPH_80_0.70_4.col", "outrel/ASSMIN4.txt", "ASSMIN")
-instance/random/rand4/GRAPH_80_0.70_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_80_0.70_4.col" "outrel/ASSDMAX4.txt" "ASSDMAX"
-Param("instance/random/rand4/GRAPH_80_0.70_4.col", "outrel/ASSDMAX4.txt", "ASSDMAX")
-instance/random/rand4/GRAPH_80_0.70_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_80_0.70_4.col" "outrel/CSEQ4.txt" "CSEQ"
-Param("instance/random/rand4/GRAPH_80_0.70_4.col", "outrel/CSEQ4.txt", "CSEQ")
-instance/random/rand4/GRAPH_80_0.70_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_80_0.70_4.col" "outrel/ONECMAX4.txt" "ONECMAX"
-Param("instance/random/rand4/GRAPH_80_0.70_4.col", "outrel/ONECMAX4.txt", "ONECMAX")
-instance/random/rand4/GRAPH_80_0.70_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_80_0.70_4.col" "outrel/ONECDMAX4.txt" "ONECDMAX"
-Param("instance/random/rand4/GRAPH_80_0.70_4.col", "outrel/ONECDMAX4.txt", "ONECDMAX")
-instance/random/rand4/GRAPH_80_0.70_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_80_0.70_4.col" "outrel/GCSEQ4.txt" "GCSEQ"
-Param("instance/random/rand4/GRAPH_80_0.70_4.col", "outrel/GCSEQ4.txt", "GCSEQ")
-instance/random/rand4/GRAPH_80_0.70_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_80_0.70_4.col" "outrel/ONEGCMAX4.txt" "ONEGCMAX"
-Param("instance/random/rand4/GRAPH_80_0.70_4.col", "outrel/ONEGCMAX4.txt", "ONEGCMAX")
-instance/random/rand4/GRAPH_80_0.70_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_80_0.70_4.col" "outrel/ONEGCDMAX4.txt" "ONEGCDMAX"
-Param("instance/random/rand4/GRAPH_80_0.70_4.col", "outrel/ONEGCDMAX4.txt", "ONEGCDMAX")
-instance/random/rand4/GRAPH_80_0.70_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_80_0.80_4.col" "outrel/ASS4.txt" "ASS"
-Param("instance/random/rand4/GRAPH_80_0.80_4.col", "outrel/ASS4.txt", "ASS")
-instance/random/rand4/GRAPH_80_0.80_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_80_0.80_4.col" "outrel/ASSMIN4.txt" "ASSMIN"
-Param("instance/random/rand4/GRAPH_80_0.80_4.col", "outrel/ASSMIN4.txt", "ASSMIN")
-instance/random/rand4/GRAPH_80_0.80_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_80_0.80_4.col" "outrel/ASSDMAX4.txt" "ASSDMAX"
-Param("instance/random/rand4/GRAPH_80_0.80_4.col", "outrel/ASSDMAX4.txt", "ASSDMAX")
-instance/random/rand4/GRAPH_80_0.80_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_80_0.80_4.col" "outrel/CSEQ4.txt" "CSEQ"
-Param("instance/random/rand4/GRAPH_80_0.80_4.col", "outrel/CSEQ4.txt", "CSEQ")
-instance/random/rand4/GRAPH_80_0.80_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_80_0.80_4.col" "outrel/ONECMAX4.txt" "ONECMAX"
-Param("instance/random/rand4/GRAPH_80_0.80_4.col", "outrel/ONECMAX4.txt", "ONECMAX")
-instance/random/rand4/GRAPH_80_0.80_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_80_0.80_4.col" "outrel/ONECDMAX4.txt" "ONECDMAX"
-Param("instance/random/rand4/GRAPH_80_0.80_4.col", "outrel/ONECDMAX4.txt", "ONECDMAX")
-instance/random/rand4/GRAPH_80_0.80_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_80_0.80_4.col" "outrel/GCSEQ4.txt" "GCSEQ"
-Param("instance/random/rand4/GRAPH_80_0.80_4.col", "outrel/GCSEQ4.txt", "GCSEQ")
-instance/random/rand4/GRAPH_80_0.80_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_80_0.80_4.col" "outrel/ONEGCMAX4.txt" "ONEGCMAX"
-Param("instance/random/rand4/GRAPH_80_0.80_4.col", "outrel/ONEGCMAX4.txt", "ONEGCMAX")
-instance/random/rand4/GRAPH_80_0.80_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_80_0.80_4.col" "outrel/ONEGCDMAX4.txt" "ONEGCDMAX"
-Param("instance/random/rand4/GRAPH_80_0.80_4.col", "outrel/ONEGCDMAX4.txt", "ONEGCDMAX")
-instance/random/rand4/GRAPH_80_0.80_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_80_0.90_4.col" "outrel/ASS4.txt" "ASS"
-Param("instance/random/rand4/GRAPH_80_0.90_4.col", "outrel/ASS4.txt", "ASS")
-instance/random/rand4/GRAPH_80_0.90_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_80_0.90_4.col" "outrel/ASSMIN4.txt" "ASSMIN"
-Param("instance/random/rand4/GRAPH_80_0.90_4.col", "outrel/ASSMIN4.txt", "ASSMIN")
-instance/random/rand4/GRAPH_80_0.90_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_80_0.90_4.col" "outrel/ASSDMAX4.txt" "ASSDMAX"
-Param("instance/random/rand4/GRAPH_80_0.90_4.col", "outrel/ASSDMAX4.txt", "ASSDMAX")
-instance/random/rand4/GRAPH_80_0.90_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_80_0.90_4.col" "outrel/CSEQ4.txt" "CSEQ"
-Param("instance/random/rand4/GRAPH_80_0.90_4.col", "outrel/CSEQ4.txt", "CSEQ")
-instance/random/rand4/GRAPH_80_0.90_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_80_0.90_4.col" "outrel/ONECMAX4.txt" "ONECMAX"
-Param("instance/random/rand4/GRAPH_80_0.90_4.col", "outrel/ONECMAX4.txt", "ONECMAX")
-instance/random/rand4/GRAPH_80_0.90_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_80_0.90_4.col" "outrel/ONECDMAX4.txt" "ONECDMAX"
-Param("instance/random/rand4/GRAPH_80_0.90_4.col", "outrel/ONECDMAX4.txt", "ONECDMAX")
-instance/random/rand4/GRAPH_80_0.90_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_80_0.90_4.col" "outrel/GCSEQ4.txt" "GCSEQ"
-Param("instance/random/rand4/GRAPH_80_0.90_4.col", "outrel/GCSEQ4.txt", "GCSEQ")
-instance/random/rand4/GRAPH_80_0.90_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_80_0.90_4.col" "outrel/ONEGCMAX4.txt" "ONEGCMAX"
-Param("instance/random/rand4/GRAPH_80_0.90_4.col", "outrel/ONEGCMAX4.txt", "ONEGCMAX")
-instance/random/rand4/GRAPH_80_0.90_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_80_0.90_4.col" "outrel/ONEGCDMAX4.txt" "ONEGCDMAX"
-Param("instance/random/rand4/GRAPH_80_0.90_4.col", "outrel/ONEGCDMAX4.txt", "ONEGCDMAX")
-instance/random/rand4/GRAPH_80_0.90_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_90_0.10_4.col" "outrel/ASS4.txt" "ASS"
-Param("instance/random/rand4/GRAPH_90_0.10_4.col", "outrel/ASS4.txt", "ASS")
-instance/random/rand4/GRAPH_90_0.10_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_90_0.10_4.col" "outrel/ASSMIN4.txt" "ASSMIN"
-Param("instance/random/rand4/GRAPH_90_0.10_4.col", "outrel/ASSMIN4.txt", "ASSMIN")
-instance/random/rand4/GRAPH_90_0.10_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_90_0.10_4.col" "outrel/ASSDMAX4.txt" "ASSDMAX"
-Param("instance/random/rand4/GRAPH_90_0.10_4.col", "outrel/ASSDMAX4.txt", "ASSDMAX")
-instance/random/rand4/GRAPH_90_0.10_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_90_0.10_4.col" "outrel/CSEQ4.txt" "CSEQ"
-Param("instance/random/rand4/GRAPH_90_0.10_4.col", "outrel/CSEQ4.txt", "CSEQ")
-instance/random/rand4/GRAPH_90_0.10_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_90_0.10_4.col" "outrel/ONECMAX4.txt" "ONECMAX"
-Param("instance/random/rand4/GRAPH_90_0.10_4.col", "outrel/ONECMAX4.txt", "ONECMAX")
-instance/random/rand4/GRAPH_90_0.10_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_90_0.10_4.col" "outrel/ONECDMAX4.txt" "ONECDMAX"
-Param("instance/random/rand4/GRAPH_90_0.10_4.col", "outrel/ONECDMAX4.txt", "ONECDMAX")
-instance/random/rand4/GRAPH_90_0.10_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_90_0.10_4.col" "outrel/GCSEQ4.txt" "GCSEQ"
-Param("instance/random/rand4/GRAPH_90_0.10_4.col", "outrel/GCSEQ4.txt", "GCSEQ")
-instance/random/rand4/GRAPH_90_0.10_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_90_0.10_4.col" "outrel/ONEGCMAX4.txt" "ONEGCMAX"
-Param("instance/random/rand4/GRAPH_90_0.10_4.col", "outrel/ONEGCMAX4.txt", "ONEGCMAX")
-instance/random/rand4/GRAPH_90_0.10_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_90_0.10_4.col" "outrel/ONEGCDMAX4.txt" "ONEGCDMAX"
-Param("instance/random/rand4/GRAPH_90_0.10_4.col", "outrel/ONEGCDMAX4.txt", "ONEGCDMAX")
-instance/random/rand4/GRAPH_90_0.10_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_90_0.20_4.col" "outrel/ASS4.txt" "ASS"
-Param("instance/random/rand4/GRAPH_90_0.20_4.col", "outrel/ASS4.txt", "ASS")
-instance/random/rand4/GRAPH_90_0.20_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_90_0.20_4.col" "outrel/ASSMIN4.txt" "ASSMIN"
-Param("instance/random/rand4/GRAPH_90_0.20_4.col", "outrel/ASSMIN4.txt", "ASSMIN")
-instance/random/rand4/GRAPH_90_0.20_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_90_0.20_4.col" "outrel/ASSDMAX4.txt" "ASSDMAX"
-Param("instance/random/rand4/GRAPH_90_0.20_4.col", "outrel/ASSDMAX4.txt", "ASSDMAX")
-instance/random/rand4/GRAPH_90_0.20_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_90_0.20_4.col" "outrel/CSEQ4.txt" "CSEQ"
-Param("instance/random/rand4/GRAPH_90_0.20_4.col", "outrel/CSEQ4.txt", "CSEQ")
-instance/random/rand4/GRAPH_90_0.20_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_90_0.20_4.col" "outrel/ONECMAX4.txt" "ONECMAX"
-Param("instance/random/rand4/GRAPH_90_0.20_4.col", "outrel/ONECMAX4.txt", "ONECMAX")
-instance/random/rand4/GRAPH_90_0.20_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_90_0.20_4.col" "outrel/ONECDMAX4.txt" "ONECDMAX"
-Param("instance/random/rand4/GRAPH_90_0.20_4.col", "outrel/ONECDMAX4.txt", "ONECDMAX")
-instance/random/rand4/GRAPH_90_0.20_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_90_0.20_4.col" "outrel/GCSEQ4.txt" "GCSEQ"
-Param("instance/random/rand4/GRAPH_90_0.20_4.col", "outrel/GCSEQ4.txt", "GCSEQ")
-instance/random/rand4/GRAPH_90_0.20_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_90_0.20_4.col" "outrel/ONEGCMAX4.txt" "ONEGCMAX"
-Param("instance/random/rand4/GRAPH_90_0.20_4.col", "outrel/ONEGCMAX4.txt", "ONEGCMAX")
-instance/random/rand4/GRAPH_90_0.20_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_90_0.20_4.col" "outrel/ONEGCDMAX4.txt" "ONEGCDMAX"
-Param("instance/random/rand4/GRAPH_90_0.20_4.col", "outrel/ONEGCDMAX4.txt", "ONEGCDMAX")
-instance/random/rand4/GRAPH_90_0.20_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_90_0.30_4.col" "outrel/ASS4.txt" "ASS"
-Param("instance/random/rand4/GRAPH_90_0.30_4.col", "outrel/ASS4.txt", "ASS")
-instance/random/rand4/GRAPH_90_0.30_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_90_0.30_4.col" "outrel/ASSMIN4.txt" "ASSMIN"
-Param("instance/random/rand4/GRAPH_90_0.30_4.col", "outrel/ASSMIN4.txt", "ASSMIN")
-instance/random/rand4/GRAPH_90_0.30_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_90_0.30_4.col" "outrel/ASSDMAX4.txt" "ASSDMAX"
-Param("instance/random/rand4/GRAPH_90_0.30_4.col", "outrel/ASSDMAX4.txt", "ASSDMAX")
-instance/random/rand4/GRAPH_90_0.30_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_90_0.30_4.col" "outrel/CSEQ4.txt" "CSEQ"
-Param("instance/random/rand4/GRAPH_90_0.30_4.col", "outrel/CSEQ4.txt", "CSEQ")
-instance/random/rand4/GRAPH_90_0.30_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_90_0.30_4.col" "outrel/ONECMAX4.txt" "ONECMAX"
-Param("instance/random/rand4/GRAPH_90_0.30_4.col", "outrel/ONECMAX4.txt", "ONECMAX")
-instance/random/rand4/GRAPH_90_0.30_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_90_0.30_4.col" "outrel/ONECDMAX4.txt" "ONECDMAX"
-Param("instance/random/rand4/GRAPH_90_0.30_4.col", "outrel/ONECDMAX4.txt", "ONECDMAX")
-instance/random/rand4/GRAPH_90_0.30_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_90_0.30_4.col" "outrel/GCSEQ4.txt" "GCSEQ"
-Param("instance/random/rand4/GRAPH_90_0.30_4.col", "outrel/GCSEQ4.txt", "GCSEQ")
-instance/random/rand4/GRAPH_90_0.30_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_90_0.30_4.col" "outrel/ONEGCMAX4.txt" "ONEGCMAX"
-Param("instance/random/rand4/GRAPH_90_0.30_4.col", "outrel/ONEGCMAX4.txt", "ONEGCMAX")
-instance/random/rand4/GRAPH_90_0.30_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_90_0.30_4.col" "outrel/ONEGCDMAX4.txt" "ONEGCDMAX"
-Param("instance/random/rand4/GRAPH_90_0.30_4.col", "outrel/ONEGCDMAX4.txt", "ONEGCDMAX")
-instance/random/rand4/GRAPH_90_0.30_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_90_0.40_4.col" "outrel/ASS4.txt" "ASS"
-Param("instance/random/rand4/GRAPH_90_0.40_4.col", "outrel/ASS4.txt", "ASS")
-instance/random/rand4/GRAPH_90_0.40_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_90_0.40_4.col" "outrel/ASSMIN4.txt" "ASSMIN"
-Param("instance/random/rand4/GRAPH_90_0.40_4.col", "outrel/ASSMIN4.txt", "ASSMIN")
-instance/random/rand4/GRAPH_90_0.40_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_90_0.40_4.col" "outrel/ASSDMAX4.txt" "ASSDMAX"
-Param("instance/random/rand4/GRAPH_90_0.40_4.col", "outrel/ASSDMAX4.txt", "ASSDMAX")
-instance/random/rand4/GRAPH_90_0.40_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_90_0.40_4.col" "outrel/CSEQ4.txt" "CSEQ"
-Param("instance/random/rand4/GRAPH_90_0.40_4.col", "outrel/CSEQ4.txt", "CSEQ")
-instance/random/rand4/GRAPH_90_0.40_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_90_0.40_4.col" "outrel/ONECMAX4.txt" "ONECMAX"
-Param("instance/random/rand4/GRAPH_90_0.40_4.col", "outrel/ONECMAX4.txt", "ONECMAX")
-instance/random/rand4/GRAPH_90_0.40_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_90_0.40_4.col" "outrel/ONECDMAX4.txt" "ONECDMAX"
-Param("instance/random/rand4/GRAPH_90_0.40_4.col", "outrel/ONECDMAX4.txt", "ONECDMAX")
-instance/random/rand4/GRAPH_90_0.40_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_90_0.40_4.col" "outrel/GCSEQ4.txt" "GCSEQ"
-Param("instance/random/rand4/GRAPH_90_0.40_4.col", "outrel/GCSEQ4.txt", "GCSEQ")
-instance/random/rand4/GRAPH_90_0.40_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_90_0.40_4.col" "outrel/ONEGCMAX4.txt" "ONEGCMAX"
-Param("instance/random/rand4/GRAPH_90_0.40_4.col", "outrel/ONEGCMAX4.txt", "ONEGCMAX")
-instance/random/rand4/GRAPH_90_0.40_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_90_0.40_4.col" "outrel/ONEGCDMAX4.txt" "ONEGCDMAX"
-Param("instance/random/rand4/GRAPH_90_0.40_4.col", "outrel/ONEGCDMAX4.txt", "ONEGCDMAX")
-instance/random/rand4/GRAPH_90_0.40_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_90_0.50_4.col" "outrel/ASS4.txt" "ASS"
-Param("instance/random/rand4/GRAPH_90_0.50_4.col", "outrel/ASS4.txt", "ASS")
-instance/random/rand4/GRAPH_90_0.50_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_90_0.50_4.col" "outrel/ASSMIN4.txt" "ASSMIN"
-Param("instance/random/rand4/GRAPH_90_0.50_4.col", "outrel/ASSMIN4.txt", "ASSMIN")
-instance/random/rand4/GRAPH_90_0.50_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_90_0.50_4.col" "outrel/ASSDMAX4.txt" "ASSDMAX"
-Param("instance/random/rand4/GRAPH_90_0.50_4.col", "outrel/ASSDMAX4.txt", "ASSDMAX")
-instance/random/rand4/GRAPH_90_0.50_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_90_0.50_4.col" "outrel/CSEQ4.txt" "CSEQ"
-Param("instance/random/rand4/GRAPH_90_0.50_4.col", "outrel/CSEQ4.txt", "CSEQ")
-instance/random/rand4/GRAPH_90_0.50_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_90_0.50_4.col" "outrel/ONECMAX4.txt" "ONECMAX"
-Param("instance/random/rand4/GRAPH_90_0.50_4.col", "outrel/ONECMAX4.txt", "ONECMAX")
-instance/random/rand4/GRAPH_90_0.50_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_90_0.50_4.col" "outrel/ONECDMAX4.txt" "ONECDMAX"
-Param("instance/random/rand4/GRAPH_90_0.50_4.col", "outrel/ONECDMAX4.txt", "ONECDMAX")
-instance/random/rand4/GRAPH_90_0.50_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_90_0.50_4.col" "outrel/GCSEQ4.txt" "GCSEQ"
-Param("instance/random/rand4/GRAPH_90_0.50_4.col", "outrel/GCSEQ4.txt", "GCSEQ")
-instance/random/rand4/GRAPH_90_0.50_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_90_0.50_4.col" "outrel/ONEGCMAX4.txt" "ONEGCMAX"
-Param("instance/random/rand4/GRAPH_90_0.50_4.col", "outrel/ONEGCMAX4.txt", "ONEGCMAX")
-instance/random/rand4/GRAPH_90_0.50_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_90_0.50_4.col" "outrel/ONEGCDMAX4.txt" "ONEGCDMAX"
-Param("instance/random/rand4/GRAPH_90_0.50_4.col", "outrel/ONEGCDMAX4.txt", "ONEGCDMAX")
-instance/random/rand4/GRAPH_90_0.50_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_90_0.5_4.col" "outrel/ASS4.txt" "ASS"
-Param("instance/random/rand4/GRAPH_90_0.5_4.col", "outrel/ASS4.txt", "ASS")
-instance/random/rand4/GRAPH_90_0.5_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_90_0.5_4.col" "outrel/ASSMIN4.txt" "ASSMIN"
-Param("instance/random/rand4/GRAPH_90_0.5_4.col", "outrel/ASSMIN4.txt", "ASSMIN")
-instance/random/rand4/GRAPH_90_0.5_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_90_0.5_4.col" "outrel/ASSDMAX4.txt" "ASSDMAX"
-Param("instance/random/rand4/GRAPH_90_0.5_4.col", "outrel/ASSDMAX4.txt", "ASSDMAX")
-instance/random/rand4/GRAPH_90_0.5_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_90_0.5_4.col" "outrel/CSEQ4.txt" "CSEQ"
-Param("instance/random/rand4/GRAPH_90_0.5_4.col", "outrel/CSEQ4.txt", "CSEQ")
-instance/random/rand4/GRAPH_90_0.5_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_90_0.5_4.col" "outrel/ONECMAX4.txt" "ONECMAX"
-Param("instance/random/rand4/GRAPH_90_0.5_4.col", "outrel/ONECMAX4.txt", "ONECMAX")
-instance/random/rand4/GRAPH_90_0.5_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_90_0.5_4.col" "outrel/ONECDMAX4.txt" "ONECDMAX"
-Param("instance/random/rand4/GRAPH_90_0.5_4.col", "outrel/ONECDMAX4.txt", "ONECDMAX")
-instance/random/rand4/GRAPH_90_0.5_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_90_0.5_4.col" "outrel/GCSEQ4.txt" "GCSEQ"
-Param("instance/random/rand4/GRAPH_90_0.5_4.col", "outrel/GCSEQ4.txt", "GCSEQ")
-instance/random/rand4/GRAPH_90_0.5_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_90_0.5_4.col" "outrel/ONEGCMAX4.txt" "ONEGCMAX"
-Param("instance/random/rand4/GRAPH_90_0.5_4.col", "outrel/ONEGCMAX4.txt", "ONEGCMAX")
-instance/random/rand4/GRAPH_90_0.5_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_90_0.5_4.col" "outrel/ONEGCDMAX4.txt" "ONEGCDMAX"
-Param("instance/random/rand4/GRAPH_90_0.5_4.col", "outrel/ONEGCDMAX4.txt", "ONEGCDMAX")
-instance/random/rand4/GRAPH_90_0.5_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_90_0.60_4.col" "outrel/ASS4.txt" "ASS"
-Param("instance/random/rand4/GRAPH_90_0.60_4.col", "outrel/ASS4.txt", "ASS")
-instance/random/rand4/GRAPH_90_0.60_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_90_0.60_4.col" "outrel/ASSMIN4.txt" "ASSMIN"
-Param("instance/random/rand4/GRAPH_90_0.60_4.col", "outrel/ASSMIN4.txt", "ASSMIN")
-instance/random/rand4/GRAPH_90_0.60_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_90_0.60_4.col" "outrel/ASSDMAX4.txt" "ASSDMAX"
-Param("instance/random/rand4/GRAPH_90_0.60_4.col", "outrel/ASSDMAX4.txt", "ASSDMAX")
-instance/random/rand4/GRAPH_90_0.60_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_90_0.60_4.col" "outrel/CSEQ4.txt" "CSEQ"
-Param("instance/random/rand4/GRAPH_90_0.60_4.col", "outrel/CSEQ4.txt", "CSEQ")
-instance/random/rand4/GRAPH_90_0.60_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_90_0.60_4.col" "outrel/ONECMAX4.txt" "ONECMAX"
-Param("instance/random/rand4/GRAPH_90_0.60_4.col", "outrel/ONECMAX4.txt", "ONECMAX")
-instance/random/rand4/GRAPH_90_0.60_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_90_0.60_4.col" "outrel/ONECDMAX4.txt" "ONECDMAX"
-Param("instance/random/rand4/GRAPH_90_0.60_4.col", "outrel/ONECDMAX4.txt", "ONECDMAX")
-instance/random/rand4/GRAPH_90_0.60_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_90_0.60_4.col" "outrel/GCSEQ4.txt" "GCSEQ"
-Param("instance/random/rand4/GRAPH_90_0.60_4.col", "outrel/GCSEQ4.txt", "GCSEQ")
-instance/random/rand4/GRAPH_90_0.60_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_90_0.60_4.col" "outrel/ONEGCMAX4.txt" "ONEGCMAX"
-Param("instance/random/rand4/GRAPH_90_0.60_4.col", "outrel/ONEGCMAX4.txt", "ONEGCMAX")
-instance/random/rand4/GRAPH_90_0.60_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_90_0.60_4.col" "outrel/ONEGCDMAX4.txt" "ONEGCDMAX"
-Param("instance/random/rand4/GRAPH_90_0.60_4.col", "outrel/ONEGCDMAX4.txt", "ONEGCDMAX")
-instance/random/rand4/GRAPH_90_0.60_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_90_0.70_4.col" "outrel/ASS4.txt" "ASS"
-Param("instance/random/rand4/GRAPH_90_0.70_4.col", "outrel/ASS4.txt", "ASS")
-instance/random/rand4/GRAPH_90_0.70_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_90_0.70_4.col" "outrel/ASSMIN4.txt" "ASSMIN"
-Param("instance/random/rand4/GRAPH_90_0.70_4.col", "outrel/ASSMIN4.txt", "ASSMIN")
-instance/random/rand4/GRAPH_90_0.70_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_90_0.70_4.col" "outrel/ASSDMAX4.txt" "ASSDMAX"
-Param("instance/random/rand4/GRAPH_90_0.70_4.col", "outrel/ASSDMAX4.txt", "ASSDMAX")
-instance/random/rand4/GRAPH_90_0.70_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_90_0.70_4.col" "outrel/CSEQ4.txt" "CSEQ"
-Param("instance/random/rand4/GRAPH_90_0.70_4.col", "outrel/CSEQ4.txt", "CSEQ")
-instance/random/rand4/GRAPH_90_0.70_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_90_0.70_4.col" "outrel/ONECMAX4.txt" "ONECMAX"
-Param("instance/random/rand4/GRAPH_90_0.70_4.col", "outrel/ONECMAX4.txt", "ONECMAX")
-instance/random/rand4/GRAPH_90_0.70_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_90_0.70_4.col" "outrel/ONECDMAX4.txt" "ONECDMAX"
-Param("instance/random/rand4/GRAPH_90_0.70_4.col", "outrel/ONECDMAX4.txt", "ONECDMAX")
-instance/random/rand4/GRAPH_90_0.70_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_90_0.70_4.col" "outrel/GCSEQ4.txt" "GCSEQ"
-Param("instance/random/rand4/GRAPH_90_0.70_4.col", "outrel/GCSEQ4.txt", "GCSEQ")
-instance/random/rand4/GRAPH_90_0.70_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_90_0.70_4.col" "outrel/ONEGCMAX4.txt" "ONEGCMAX"
-Param("instance/random/rand4/GRAPH_90_0.70_4.col", "outrel/ONEGCMAX4.txt", "ONEGCMAX")
-instance/random/rand4/GRAPH_90_0.70_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_90_0.70_4.col" "outrel/ONEGCDMAX4.txt" "ONEGCDMAX"
-Param("instance/random/rand4/GRAPH_90_0.70_4.col", "outrel/ONEGCDMAX4.txt", "ONEGCDMAX")
-instance/random/rand4/GRAPH_90_0.70_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_90_0.80_4.col" "outrel/ASS4.txt" "ASS"
-Param("instance/random/rand4/GRAPH_90_0.80_4.col", "outrel/ASS4.txt", "ASS")
-instance/random/rand4/GRAPH_90_0.80_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_90_0.80_4.col" "outrel/ASSMIN4.txt" "ASSMIN"
-Param("instance/random/rand4/GRAPH_90_0.80_4.col", "outrel/ASSMIN4.txt", "ASSMIN")
-instance/random/rand4/GRAPH_90_0.80_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_90_0.80_4.col" "outrel/ASSDMAX4.txt" "ASSDMAX"
-Param("instance/random/rand4/GRAPH_90_0.80_4.col", "outrel/ASSDMAX4.txt", "ASSDMAX")
-instance/random/rand4/GRAPH_90_0.80_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_90_0.80_4.col" "outrel/CSEQ4.txt" "CSEQ"
-Param("instance/random/rand4/GRAPH_90_0.80_4.col", "outrel/CSEQ4.txt", "CSEQ")
-instance/random/rand4/GRAPH_90_0.80_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_90_0.80_4.col" "outrel/ONECMAX4.txt" "ONECMAX"
-Param("instance/random/rand4/GRAPH_90_0.80_4.col", "outrel/ONECMAX4.txt", "ONECMAX")
-instance/random/rand4/GRAPH_90_0.80_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_90_0.80_4.col" "outrel/ONECDMAX4.txt" "ONECDMAX"
-Param("instance/random/rand4/GRAPH_90_0.80_4.col", "outrel/ONECDMAX4.txt", "ONECDMAX")
-instance/random/rand4/GRAPH_90_0.80_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_90_0.80_4.col" "outrel/GCSEQ4.txt" "GCSEQ"
-Param("instance/random/rand4/GRAPH_90_0.80_4.col", "outrel/GCSEQ4.txt", "GCSEQ")
-instance/random/rand4/GRAPH_90_0.80_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_90_0.80_4.col" "outrel/ONEGCMAX4.txt" "ONEGCMAX"
-Param("instance/random/rand4/GRAPH_90_0.80_4.col", "outrel/ONEGCMAX4.txt", "ONEGCMAX")
-instance/random/rand4/GRAPH_90_0.80_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_90_0.80_4.col" "outrel/ONEGCDMAX4.txt" "ONEGCDMAX"
-Param("instance/random/rand4/GRAPH_90_0.80_4.col", "outrel/ONEGCDMAX4.txt", "ONEGCDMAX")
-instance/random/rand4/GRAPH_90_0.80_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_90_0.90_4.col" "outrel/ASS4.txt" "ASS"
-Param("instance/random/rand4/GRAPH_90_0.90_4.col", "outrel/ASS4.txt", "ASS")
-instance/random/rand4/GRAPH_90_0.90_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_90_0.90_4.col" "outrel/ASSMIN4.txt" "ASSMIN"
-Param("instance/random/rand4/GRAPH_90_0.90_4.col", "outrel/ASSMIN4.txt", "ASSMIN")
-instance/random/rand4/GRAPH_90_0.90_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_90_0.90_4.col" "outrel/ASSDMAX4.txt" "ASSDMAX"
-Param("instance/random/rand4/GRAPH_90_0.90_4.col", "outrel/ASSDMAX4.txt", "ASSDMAX")
-instance/random/rand4/GRAPH_90_0.90_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_90_0.90_4.col" "outrel/CSEQ4.txt" "CSEQ"
-Param("instance/random/rand4/GRAPH_90_0.90_4.col", "outrel/CSEQ4.txt", "CSEQ")
-instance/random/rand4/GRAPH_90_0.90_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_90_0.90_4.col" "outrel/ONECMAX4.txt" "ONECMAX"
-Param("instance/random/rand4/GRAPH_90_0.90_4.col", "outrel/ONECMAX4.txt", "ONECMAX")
-instance/random/rand4/GRAPH_90_0.90_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_90_0.90_4.col" "outrel/ONECDMAX4.txt" "ONECDMAX"
-Param("instance/random/rand4/GRAPH_90_0.90_4.col", "outrel/ONECDMAX4.txt", "ONECDMAX")
-instance/random/rand4/GRAPH_90_0.90_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_90_0.90_4.col" "outrel/GCSEQ4.txt" "GCSEQ"
-Param("instance/random/rand4/GRAPH_90_0.90_4.col", "outrel/GCSEQ4.txt", "GCSEQ")
-instance/random/rand4/GRAPH_90_0.90_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_90_0.90_4.col" "outrel/ONEGCMAX4.txt" "ONEGCMAX"
-Param("instance/random/rand4/GRAPH_90_0.90_4.col", "outrel/ONEGCMAX4.txt", "ONEGCMAX")
-instance/random/rand4/GRAPH_90_0.90_4.col
-Running: julia harmonic.jl "instance/random/rand4/GRAPH_90_0.90_4.col" "outrel/ONEGCDMAX4.txt" "ONEGCDMAX"
-Param("instance/random/rand4/GRAPH_90_0.90_4.col", "outrel/ONEGCDMAX4.txt", "ONEGCDMAX")
-instance/random/rand4/GRAPH_90_0.90_4.col
+48 has color 43
+49 has color 44
+50 has color 45
+bestsol = 45.0
+bestbound = 45.0
+Nodes = 1
+Solver time = 0.12612581253051758
+Param("instance/MyTests/50_0.3.txt", "out2/ASSMIN.txt", "ASSMIN")
+instance/MyTests/50_0.3.txt
+Set parameter Username
+Set parameter LicenseID to value 2762807
+Academic license - for non-commercial use only - expires 2027-01-10
+Set parameter MemLimit to value 12
+Set parameter TimeLimit to value 3600
+Set parameter Threads to value 1
+Set parameter Threads to value 1
+Set parameter TimeLimit to value 3600
+Set parameter MemLimit to value 12
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (linux64 - "Ubuntu 24.04.3 LTS")
+
+CPU model: Intel(R) Xeon(R) CPU E5-2620 0 @ 2.00GHz, instruction set [SSE2|AVX]
+Thread count: 12 physical cores, 24 logical processors, using up to 1 threads
+
+Non-default parameters:
+TimeLimit  3600
+MemLimit  12
+Threads  1
+
+Optimize a model with 330630 rows, 63 columns and 223616 nonzeros (Min)
+Model fingerprint: 0xbf87bede
+Model has 50 linear objective coefficients
+Variable types: 0 continuous, 63 integer (63 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [1e+00, 1e+00]
+Found heuristic solution: objective 50.0000000
+Presolve removed 328770 rows and 50 columns
+Presolve time: 0.07s
+Presolved: 1860 rows, 13 columns, 5507 nonzeros
+Variable types: 0 continuous, 13 integer (13 binary)
+Performing another presolve...
+Presolve removed 1860 rows and 13 columns
+Presolve time: 0.00s
+Found heuristic solution: objective 45.0000000
+
+Explored 1 nodes (0 simplex iterations) in 0.11 seconds (0.06 work units)
+Thread count was 1 (of 24 available processors)
+
+Solution count 2: 45 50 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 4.500000000000e+01, best bound 4.500000000000e+01, gap 0.0000%
+
+User-callback calls 45, time in user-callback 0.00 sec
+COLORING
+1 has color 1
+2 has color 2
+3 has color 3
+4 has color 4
+5 has color 5
+6 has color 6
+7 has color 7
+8 has color 7
+9 has color 8
+10 has color 9
+11 has color 10
+12 has color 11
+13 has color 12
+14 has color 13
+15 has color 14
+16 has color 15
+17 has color 16
+18 has color 17
+19 has color 18
+20 has color 18
+21 has color 19
+22 has color 20
+23 has color 21
+24 has color 22
+25 has color 23
+26 has color 24
+27 has color 25
+28 has color 26
+29 has color 27
+30 has color 28
+31 has color 29
+32 has color 14
+33 has color 30
+34 has color 31
+35 has color 32
+36 has color 33
+37 has color 34
+38 has color 22
+39 has color 35
+40 has color 36
+41 has color 34
+42 has color 37
+43 has color 38
+44 has color 39
+45 has color 40
+46 has color 41
+47 has color 42
+48 has color 43
+49 has color 44
+50 has color 45
+bestsol = 45.0
+bestbound = 45.0
+Nodes = 1
+Solver time = 0.1124870777130127
+Param("instance/MyTests/50_0.3.txt", "out2/ASSDMAX.txt", "ASSDMAX")
+instance/MyTests/50_0.3.txt
+Set parameter Username
+Set parameter LicenseID to value 2762807
+Academic license - for non-commercial use only - expires 2027-01-10
+Set parameter MemLimit to value 12
+Set parameter TimeLimit to value 3600
+Set parameter Threads to value 1
+Set parameter Threads to value 1
+Set parameter TimeLimit to value 3600
+Set parameter MemLimit to value 12
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (linux64 - "Ubuntu 24.04.3 LTS")
+
+CPU model: Intel(R) Xeon(R) CPU E5-2620 0 @ 2.00GHz, instruction set [SSE2|AVX]
+Thread count: 12 physical cores, 24 logical processors, using up to 1 threads
+
+Non-default parameters:
+TimeLimit  3600
+MemLimit  12
+Threads  1
+
+Optimize a model with 337426 rows, 63 columns and 239443 nonzeros (Min)
+Model fingerprint: 0x6bda4d73
+Model has 50 linear objective coefficients
+Variable types: 0 continuous, 63 integer (63 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [1e+00, 1e+00]
+Found heuristic solution: objective 48.0000000
+Presolve removed 336814 rows and 49 columns
+Presolve time: 0.07s
+Presolved: 612 rows, 14 columns, 1729 nonzeros
+Variable types: 0 continuous, 14 integer (14 binary)
+Performing another presolve...
+Presolve removed 612 rows and 14 columns
+Presolve time: 0.00s
+Found heuristic solution: objective 45.0000000
+
+Explored 1 nodes (0 simplex iterations) in 0.11 seconds (0.06 work units)
+Thread count was 1 (of 24 available processors)
+
+Solution count 2: 45 48 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 4.500000000000e+01, best bound 4.500000000000e+01, gap 0.0000%
+
+User-callback calls 45, time in user-callback 0.00 sec
+COLORING
+1 has color 1
+2 has color 2
+3 has color 3
+4 has color 4
+5 has color 5
+6 has color 6
+7 has color 7
+8 has color 7
+9 has color 8
+10 has color 9
+11 has color 10
+12 has color 11
+13 has color 12
+14 has color 13
+15 has color 14
+16 has color 15
+17 has color 16
+18 has color 17
+19 has color 18
+20 has color 18
+21 has color 19
+22 has color 20
+23 has color 21
+24 has color 22
+25 has color 23
+26 has color 24
+27 has color 25
+28 has color 26
+29 has color 27
+30 has color 28
+31 has color 29
+32 has color 14
+33 has color 30
+34 has color 31
+35 has color 32
+36 has color 33
+37 has color 34
+38 has color 22
+39 has color 35
+40 has color 36
+41 has color 34
+42 has color 37
+43 has color 38
+44 has color 39
+45 has color 40
+46 has color 41
+47 has color 42
+48 has color 43
+49 has color 44
+50 has color 45
+bestsol = 45.0
+bestbound = 45.0
+Nodes = 1
+Solver time = 0.11472582817077637
+Param("instance/MyTests/50_0.3.txt", "out2/CSEQ.txt", "CSEQ")
+instance/MyTests/50_0.3.txt
+Set parameter Username
+Set parameter LicenseID to value 2762807
+Academic license - for non-commercial use only - expires 2027-01-10
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (linux64 - "Ubuntu 24.04.3 LTS")
+
+CPU model: Intel(R) Xeon(R) CPU E5-2620 0 @ 2.00GHz, instruction set [SSE2|AVX]
+Thread count: 12 physical cores, 24 logical processors, using up to 24 threads
+
+Optimize a model with 13 rows, 50 columns and 26 nonzeros (Max)
+Model fingerprint: 0x440d5aea
+Model has 50 linear objective coefficients
+Variable types: 0 continuous, 50 integer (50 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [1e+00, 1e+00]
+Found heuristic solution: objective 43.0000000
+Presolve removed 13 rows and 50 columns
+Presolve time: 0.00s
+Presolve: All rows and columns removed
+
+Explored 0 nodes (0 simplex iterations) in 0.00 seconds (0.00 work units)
+Thread count was 1 (of 24 available processors)
+
+Solution count 2: 44 43 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 4.400000000000e+01, best bound 4.400000000000e+01, gap 0.0000%
+
+User-callback calls 27, time in user-callback 0.00 sec
+Set parameter Username
+Set parameter LicenseID to value 2762807
+Academic license - for non-commercial use only - expires 2027-01-10
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (linux64 - "Ubuntu 24.04.3 LTS")
+
+CPU model: Intel(R) Xeon(R) CPU E5-2620 0 @ 2.00GHz, instruction set [SSE2|AVX]
+Thread count: 12 physical cores, 24 logical processors, using up to 24 threads
+
+Optimize a model with 1 rows, 6 columns and 2 nonzeros (Max)
+Model fingerprint: 0xb256e010
+Model has 6 linear objective coefficients
+Variable types: 0 continuous, 6 integer (6 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [1e+00, 1e+00]
+Found heuristic solution: objective 5.0000000
+Presolve removed 1 rows and 6 columns
+Presolve time: 0.00s
+Presolve: All rows and columns removed
+
+Explored 0 nodes (0 simplex iterations) in 0.00 seconds (0.00 work units)
+Thread count was 1 (of 24 available processors)
+
+Solution count 1: 5 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 5.000000000000e+00, best bound 5.000000000000e+00, gap 0.0000%
+
+User-callback calls 27, time in user-callback 0.00 sec
+Set parameter Username
+Set parameter LicenseID to value 2762807
+Academic license - for non-commercial use only - expires 2027-01-10
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (linux64 - "Ubuntu 24.04.3 LTS")
+
+CPU model: Intel(R) Xeon(R) CPU E5-2620 0 @ 2.00GHz, instruction set [SSE2|AVX]
+Thread count: 12 physical cores, 24 logical processors, using up to 24 threads
+
+Optimize a model with 0 rows, 1 columns and 0 nonzeros (Max)
+Model fingerprint: 0xbecc228a
+Model has 1 linear objective coefficients
+Variable types: 0 continuous, 1 integer (1 binary)
+Coefficient statistics:
+  Matrix range     [0e+00, 0e+00]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [0e+00, 0e+00]
+Found heuristic solution: objective 1.0000000
+Presolve removed 0 rows and 1 columns
+Presolve time: 0.00s
+Presolve: All rows and columns removed
+
+Explored 0 nodes (0 simplex iterations) in 0.00 seconds (0.00 work units)
+Thread count was 1 (of 24 available processors)
+
+Solution count 1: 1 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 1.000000000000e+00, best bound 1.000000000000e+00, gap 0.0000%
+
+User-callback calls 27, time in user-callback 0.00 sec
+Set parameter Username
+Set parameter LicenseID to value 2762807
+Academic license - for non-commercial use only - expires 2027-01-10
+Set parameter MemLimit to value 12
+Set parameter TimeLimit to value 3600
+Set parameter Threads to value 1
+Set parameter Threads to value 1
+Set parameter TimeLimit to value 3600
+Set parameter MemLimit to value 12
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (linux64 - "Ubuntu 24.04.3 LTS")
+
+CPU model: Intel(R) Xeon(R) CPU E5-2620 0 @ 2.00GHz, instruction set [SSE2|AVX]
+Thread count: 12 physical cores, 24 logical processors, using up to 1 threads
+
+Non-default parameters:
+TimeLimit  3600
+MemLimit  12
+Threads  1
+
+Optimize a model with 340213 rows, 63 columns and 255814 nonzeros (Min)
+Model fingerprint: 0xb4b8acca
+Model has 50 linear objective coefficients
+Variable types: 0 continuous, 63 integer (63 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [1e+00, 1e+00]
+Found heuristic solution: objective 50.0000000
+Presolve removed 340015 rows and 50 columns
+Presolve time: 0.07s
+Presolved: 198 rows, 13 columns, 511 nonzeros
+Found heuristic solution: objective 49.0000000
+Variable types: 0 continuous, 13 integer (13 binary)
+Performing another presolve...
+Presolve removed 198 rows and 13 columns
+Presolve time: 0.00s
+Found heuristic solution: objective 45.0000000
+
+Explored 1 nodes (0 simplex iterations) in 0.12 seconds (0.06 work units)
+Thread count was 1 (of 24 available processors)
+
+Solution count 3: 45 49 50 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 4.500000000000e+01, best bound 4.500000000000e+01, gap 0.0000%
+
+User-callback calls 46, time in user-callback 0.00 sec
+COLORING
+1 has color 1
+2 has color 2
+3 has color 3
+4 has color 4
+5 has color 5
+6 has color 6
+7 has color 7
+8 has color 7
+9 has color 8
+10 has color 9
+11 has color 10
+12 has color 11
+13 has color 12
+14 has color 13
+15 has color 14
+16 has color 15
+17 has color 16
+18 has color 17
+19 has color 18
+20 has color 18
+21 has color 19
+22 has color 20
+23 has color 21
+24 has color 34
+25 has color 22
+26 has color 23
+27 has color 24
+28 has color 25
+29 has color 26
+30 has color 27
+31 has color 28
+32 has color 14
+33 has color 29
+34 has color 30
+35 has color 31
+36 has color 32
+37 has color 33
+38 has color 34
+39 has color 35
+40 has color 36
+41 has color 33
+42 has color 37
+43 has color 38
+44 has color 39
+45 has color 40
+46 has color 41
+47 has color 42
+48 has color 43
+49 has color 44
+50 has color 45
+bestsol = 45.0
+bestbound = 45.0
+Nodes = 1
+Solver time = 0.12123513221740723
+Param("instance/MyTests/50_0.3.txt", "out2/ONECMAX.txt", "ONECMAX")
+instance/MyTests/50_0.3.txt
+Set parameter Username
+Set parameter LicenseID to value 2762807
+Academic license - for non-commercial use only - expires 2027-01-10
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (linux64 - "Ubuntu 24.04.3 LTS")
+
+CPU model: Intel(R) Xeon(R) CPU E5-2620 0 @ 2.00GHz, instruction set [SSE2|AVX]
+Thread count: 12 physical cores, 24 logical processors, using up to 24 threads
+
+Optimize a model with 13 rows, 50 columns and 26 nonzeros (Max)
+Model fingerprint: 0x440d5aea
+Model has 50 linear objective coefficients
+Variable types: 0 continuous, 50 integer (50 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [1e+00, 1e+00]
+Found heuristic solution: objective 43.0000000
+Presolve removed 13 rows and 50 columns
+Presolve time: 0.00s
+Presolve: All rows and columns removed
+
+Explored 0 nodes (0 simplex iterations) in 0.00 seconds (0.00 work units)
+Thread count was 1 (of 24 available processors)
+
+Solution count 2: 44 43 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 4.400000000000e+01, best bound 4.400000000000e+01, gap 0.0000%
+
+User-callback calls 27, time in user-callback 0.00 sec
+Set parameter Username
+Set parameter LicenseID to value 2762807
+Academic license - for non-commercial use only - expires 2027-01-10
+Set parameter MemLimit to value 12
+Set parameter TimeLimit to value 3600
+Set parameter Threads to value 1
+Set parameter Threads to value 1
+Set parameter TimeLimit to value 3600
+Set parameter MemLimit to value 12
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (linux64 - "Ubuntu 24.04.3 LTS")
+
+CPU model: Intel(R) Xeon(R) CPU E5-2620 0 @ 2.00GHz, instruction set [SSE2|AVX]
+Thread count: 12 physical cores, 24 logical processors, using up to 1 threads
+
+Non-default parameters:
+TimeLimit  3600
+MemLimit  12
+Threads  1
+
+Optimize a model with 340983 rows, 63 columns and 259500 nonzeros (Min)
+Model fingerprint: 0x215a313b
+Model has 50 linear objective coefficients
+Variable types: 0 continuous, 63 integer (63 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [1e+00, 1e+00]
+Found heuristic solution: objective 50.0000000
+Presolve removed 340682 rows and 51 columns
+Presolve time: 0.08s
+Presolved: 301 rows, 12 columns, 869 nonzeros
+Found heuristic solution: objective 49.0000000
+Variable types: 0 continuous, 12 integer (12 binary)
+Performing another presolve...
+Presolve removed 301 rows and 12 columns
+Presolve time: 0.00s
+Found heuristic solution: objective 45.0000000
+
+Explored 1 nodes (0 simplex iterations) in 0.12 seconds (0.07 work units)
+Thread count was 1 (of 24 available processors)
+
+Solution count 3: 45 49 50 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 4.500000000000e+01, best bound 4.500000000000e+01, gap 0.0000%
+
+User-callback calls 46, time in user-callback 0.00 sec
+COLORING
+1 has color 1
+2 has color 2
+3 has color 3
+4 has color 4
+5 has color 5
+6 has color 6
+7 has color 36
+8 has color 7
+9 has color 8
+10 has color 9
+11 has color 10
+12 has color 11
+13 has color 12
+14 has color 13
+15 has color 14
+16 has color 15
+17 has color 16
+18 has color 17
+19 has color 18
+20 has color 18
+21 has color 19
+22 has color 20
+23 has color 21
+24 has color 34
+25 has color 22
+26 has color 23
+27 has color 24
+28 has color 25
+29 has color 26
+30 has color 27
+31 has color 28
+32 has color 14
+33 has color 29
+34 has color 30
+35 has color 31
+36 has color 32
+37 has color 33
+38 has color 34
+39 has color 35
+40 has color 36
+41 has color 33
+42 has color 37
+43 has color 38
+44 has color 39
+45 has color 40
+46 has color 41
+47 has color 42
+48 has color 43
+49 has color 44
+50 has color 45
+bestsol = 45.0
+bestbound = 45.0
+Nodes = 1
+Solver time = 0.12378597259521484
+Param("instance/MyTests/50_0.3.txt", "out2/ONECDMAX.txt", "ONECDMAX")
+instance/MyTests/50_0.3.txt
+Set parameter Username
+Set parameter LicenseID to value 2762807
+Academic license - for non-commercial use only - expires 2027-01-10
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (linux64 - "Ubuntu 24.04.3 LTS")
+
+CPU model: Intel(R) Xeon(R) CPU E5-2620 0 @ 2.00GHz, instruction set [SSE2|AVX]
+Thread count: 12 physical cores, 24 logical processors, using up to 24 threads
+
+Optimize a model with 13 rows, 50 columns and 26 nonzeros (Max)
+Model fingerprint: 0x440d5aea
+Model has 50 linear objective coefficients
+Variable types: 0 continuous, 50 integer (50 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [1e+00, 1e+00]
+Found heuristic solution: objective 43.0000000
+Presolve removed 13 rows and 50 columns
+Presolve time: 0.00s
+Presolve: All rows and columns removed
+
+Explored 0 nodes (0 simplex iterations) in 0.00 seconds (0.00 work units)
+Thread count was 1 (of 24 available processors)
+
+Solution count 2: 44 43 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 4.400000000000e+01, best bound 4.400000000000e+01, gap 0.0000%
+
+User-callback calls 27, time in user-callback 0.00 sec
+Set parameter Username
+Set parameter LicenseID to value 2762807
+Academic license - for non-commercial use only - expires 2027-01-10
+Set parameter MemLimit to value 12
+Set parameter TimeLimit to value 3600
+Set parameter Threads to value 1
+Set parameter Threads to value 1
+Set parameter TimeLimit to value 3600
+Set parameter MemLimit to value 12
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (linux64 - "Ubuntu 24.04.3 LTS")
+
+CPU model: Intel(R) Xeon(R) CPU E5-2620 0 @ 2.00GHz, instruction set [SSE2|AVX]
+Thread count: 12 physical cores, 24 logical processors, using up to 1 threads
+
+Non-default parameters:
+TimeLimit  3600
+MemLimit  12
+Threads  1
+
+Optimize a model with 340213 rows, 63 columns and 255814 nonzeros (Min)
+Model fingerprint: 0xb4b8acca
+Model has 50 linear objective coefficients
+Variable types: 0 continuous, 63 integer (63 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [1e+00, 1e+00]
+Found heuristic solution: objective 50.0000000
+Presolve removed 340015 rows and 50 columns
+Presolve time: 0.07s
+Presolved: 198 rows, 13 columns, 511 nonzeros
+Found heuristic solution: objective 49.0000000
+Variable types: 0 continuous, 13 integer (13 binary)
+Performing another presolve...
+Presolve removed 198 rows and 13 columns
+Presolve time: 0.00s
+Found heuristic solution: objective 45.0000000
+
+Explored 1 nodes (0 simplex iterations) in 0.12 seconds (0.06 work units)
+Thread count was 1 (of 24 available processors)
+
+Solution count 3: 45 49 50 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 4.500000000000e+01, best bound 4.500000000000e+01, gap 0.0000%
+
+User-callback calls 46, time in user-callback 0.00 sec
+COLORING
+1 has color 1
+2 has color 2
+3 has color 3
+4 has color 4
+5 has color 5
+6 has color 6
+7 has color 7
+8 has color 7
+9 has color 8
+10 has color 9
+11 has color 10
+12 has color 11
+13 has color 12
+14 has color 13
+15 has color 14
+16 has color 15
+17 has color 16
+18 has color 17
+19 has color 18
+20 has color 18
+21 has color 19
+22 has color 20
+23 has color 21
+24 has color 34
+25 has color 22
+26 has color 23
+27 has color 24
+28 has color 25
+29 has color 26
+30 has color 27
+31 has color 28
+32 has color 14
+33 has color 29
+34 has color 30
+35 has color 31
+36 has color 32
+37 has color 33
+38 has color 34
+39 has color 35
+40 has color 36
+41 has color 33
+42 has color 37
+43 has color 38
+44 has color 39
+45 has color 40
+46 has color 41
+47 has color 42
+48 has color 43
+49 has color 44
+50 has color 45
+bestsol = 45.0
+bestbound = 45.0
+Nodes = 1
+Solver time = 0.12072992324829102
+Param("instance/MyTests/50_0.3.txt", "out2/GCSEQ.txt", "GCSEQ")
+instance/MyTests/50_0.3.txt
+Set parameter Username
+Set parameter LicenseID to value 2762807
+Academic license - for non-commercial use only - expires 2027-01-10
+Set parameter MemLimit to value 12
+Set parameter TimeLimit to value 3600
+Set parameter Threads to value 1
+Set parameter Threads to value 1
+Set parameter TimeLimit to value 3600
+Set parameter MemLimit to value 12
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (linux64 - "Ubuntu 24.04.3 LTS")
+
+CPU model: Intel(R) Xeon(R) CPU E5-2620 0 @ 2.00GHz, instruction set [SSE2|AVX]
+Thread count: 12 physical cores, 24 logical processors, using up to 1 threads
+
+Non-default parameters:
+TimeLimit  3600
+MemLimit  12
+Threads  1
+
+Optimize a model with 340426 rows, 63 columns and 255880 nonzeros (Min)
+Model fingerprint: 0x1f2ccdc0
+Model has 50 linear objective coefficients
+Variable types: 0 continuous, 63 integer (63 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [1e+00, 1e+00]
+Found heuristic solution: objective 50.0000000
+Presolve removed 340228 rows and 50 columns
+Presolve time: 0.07s
+Presolved: 198 rows, 13 columns, 511 nonzeros
+Found heuristic solution: objective 49.0000000
+Variable types: 0 continuous, 13 integer (13 binary)
+Performing another presolve...
+Presolve removed 198 rows and 13 columns
+Presolve time: 0.00s
+Found heuristic solution: objective 45.0000000
+
+Explored 1 nodes (0 simplex iterations) in 0.12 seconds (0.06 work units)
+Thread count was 1 (of 24 available processors)
+
+Solution count 3: 45 49 50 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 4.500000000000e+01, best bound 4.500000000000e+01, gap 0.0000%
+
+User-callback calls 46, time in user-callback 0.00 sec
+COLORING
+1 has color 1
+2 has color 2
+3 has color 3
+4 has color 4
+5 has color 5
+6 has color 6
+7 has color 7
+8 has color 7
+9 has color 8
+10 has color 9
+11 has color 10
+12 has color 11
+13 has color 12
+14 has color 13
+15 has color 14
+16 has color 15
+17 has color 16
+18 has color 17
+19 has color 18
+20 has color 18
+21 has color 19
+22 has color 20
+23 has color 21
+24 has color 34
+25 has color 22
+26 has color 23
+27 has color 24
+28 has color 25
+29 has color 26
+30 has color 27
+31 has color 28
+32 has color 14
+33 has color 29
+34 has color 30
+35 has color 31
+36 has color 32
+37 has color 33
+38 has color 34
+39 has color 35
+40 has color 36
+41 has color 33
+42 has color 37
+43 has color 38
+44 has color 39
+45 has color 40
+46 has color 41
+47 has color 42
+48 has color 43
+49 has color 44
+50 has color 45
+bestsol = 45.0
+bestbound = 45.0
+Nodes = 1
+Solver time = 0.12253212928771973
+Param("instance/MyTests/50_0.3.txt", "out2/ONEGCMAX.txt", "ONEGCMAX")
+instance/MyTests/50_0.3.txt
+Set parameter Username
+Set parameter LicenseID to value 2762807
+Academic license - for non-commercial use only - expires 2027-01-10
+Set parameter MemLimit to value 12
+Set parameter TimeLimit to value 3600
+Set parameter Threads to value 1
+Set parameter Threads to value 1
+Set parameter TimeLimit to value 3600
+Set parameter MemLimit to value 12
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (linux64 - "Ubuntu 24.04.3 LTS")
+
+CPU model: Intel(R) Xeon(R) CPU E5-2620 0 @ 2.00GHz, instruction set [SSE2|AVX]
+Thread count: 12 physical cores, 24 logical processors, using up to 1 threads
+
+Non-default parameters:
+TimeLimit  3600
+MemLimit  12
+Threads  1
+
+Optimize a model with 341598 rows, 63 columns and 261174 nonzeros (Min)
+Model fingerprint: 0x3dcccbe5
+Model has 50 linear objective coefficients
+Variable types: 0 continuous, 63 integer (63 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [1e+00, 1e+00]
+Found heuristic solution: objective 50.0000000
+Presolve removed 341297 rows and 51 columns
+Presolve time: 0.08s
+Presolved: 301 rows, 12 columns, 869 nonzeros
+Found heuristic solution: objective 49.0000000
+Variable types: 0 continuous, 12 integer (12 binary)
+Performing another presolve...
+Presolve removed 301 rows and 12 columns
+Presolve time: 0.00s
+Found heuristic solution: objective 45.0000000
+
+Explored 1 nodes (0 simplex iterations) in 0.12 seconds (0.07 work units)
+Thread count was 1 (of 24 available processors)
+
+Solution count 3: 45 49 50 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 4.500000000000e+01, best bound 4.500000000000e+01, gap 0.0000%
+
+User-callback calls 46, time in user-callback 0.00 sec
+COLORING
+1 has color 1
+2 has color 2
+3 has color 3
+4 has color 4
+5 has color 5
+6 has color 6
+7 has color 7
+8 has color 7
+9 has color 8
+10 has color 9
+11 has color 10
+12 has color 11
+13 has color 12
+14 has color 13
+15 has color 14
+16 has color 15
+17 has color 16
+18 has color 17
+19 has color 18
+20 has color 18
+21 has color 19
+22 has color 20
+23 has color 21
+24 has color 34
+25 has color 22
+26 has color 23
+27 has color 24
+28 has color 25
+29 has color 26
+30 has color 27
+31 has color 28
+32 has color 14
+33 has color 29
+34 has color 30
+35 has color 31
+36 has color 32
+37 has color 33
+38 has color 34
+39 has color 35
+40 has color 36
+41 has color 33
+42 has color 37
+43 has color 38
+44 has color 39
+45 has color 40
+46 has color 41
+47 has color 42
+48 has color 43
+49 has color 44
+50 has color 45
+bestsol = 45.0
+bestbound = 45.0
+Nodes = 1
+Solver time = 0.12623810768127441
+Param("instance/MyTests/50_0.3.txt", "out2/ONEGCDMAX.txt", "ONEGCDMAX")
+instance/MyTests/50_0.3.txt
+Set parameter Username
+Set parameter LicenseID to value 2762807
+Academic license - for non-commercial use only - expires 2027-01-10
+Set parameter MemLimit to value 12
+Set parameter TimeLimit to value 3600
+Set parameter Threads to value 1
+Set parameter Threads to value 1
+Set parameter TimeLimit to value 3600
+Set parameter MemLimit to value 12
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (linux64 - "Ubuntu 24.04.3 LTS")
+
+CPU model: Intel(R) Xeon(R) CPU E5-2620 0 @ 2.00GHz, instruction set [SSE2|AVX]
+Thread count: 12 physical cores, 24 logical processors, using up to 1 threads
+
+Non-default parameters:
+TimeLimit  3600
+MemLimit  12
+Threads  1
+
+Optimize a model with 340426 rows, 63 columns and 255880 nonzeros (Min)
+Model fingerprint: 0x1f2ccdc0
+Model has 50 linear objective coefficients
+Variable types: 0 continuous, 63 integer (63 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+00]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [1e+00, 1e+00]
+Found heuristic solution: objective 50.0000000
+Presolve removed 340228 rows and 50 columns
+Presolve time: 0.07s
+Presolved: 198 rows, 13 columns, 511 nonzeros
+Found heuristic solution: objective 49.0000000
+Variable types: 0 continuous, 13 integer (13 binary)
+Performing another presolve...
+Presolve removed 198 rows and 13 columns
+Presolve time: 0.00s
+Found heuristic solution: objective 45.0000000
+
+Explored 1 nodes (0 simplex iterations) in 0.12 seconds (0.06 work units)
+Thread count was 1 (of 24 available processors)
+
+Solution count 3: 45 49 50 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 4.500000000000e+01, best bound 4.500000000000e+01, gap 0.0000%
+
+User-callback calls 46, time in user-callback 0.00 sec
+COLORING
+1 has color 1
+2 has color 2
+3 has color 3
+4 has color 4
+5 has color 5
+6 has color 6
+7 has color 7
+8 has color 7
+9 has color 8
+10 has color 9
+11 has color 10
+12 has color 11
+13 has color 12
+14 has color 13
+15 has color 14
+16 has color 15
+17 has color 16
+18 has color 17
+19 has color 18
+20 has color 18
+21 has color 19
+22 has color 20
+23 has color 21
+24 has color 34
+25 has color 22
+26 has color 23
+27 has color 24
+28 has color 25
+29 has color 26
+30 has color 27
+31 has color 28
+32 has color 14
+33 has color 29
+34 has color 30
+35 has color 31
+36 has color 32
+37 has color 33
+38 has color 34
+39 has color 35
+40 has color 36
+41 has color 33
+42 has color 37
+43 has color 38
+44 has color 39
+45 has color 40
+46 has color 41
+47 has color 42
+48 has color 43
+49 has color 44
+50 has color 45
+bestsol = 45.0
+bestbound = 45.0
+Nodes = 1
+Solver time = 0.12108492851257324
