@@ -2,19 +2,20 @@ include("src/graph.jl")
 include("src/set.jl")
 include("src/model.jl")
 include("src/validation.jl")
+include("src/cuts.jl")
 
 mutable struct Param
     filein::String
     fileout::String
     option::String
+    greedy::String
+    all::String
 end
 
-
 function readParam(x)
-    if length(x) < 3
-        return Param("grafo1.col", "saida.txt", "NO")
-    end
-    return Param(x[1], x[2], x[3])
+    if length(x) == 3 return Param(x[1],x[2],x[3],"","") end
+    if length(x) >= 5 return Param(x[1], x[2], x[3], x[4], x[5]) end
+    return Param("grafo1.col", "saida.txt", "NO","","")
 end
 
 
@@ -137,7 +138,16 @@ else
     set_optimizer_attribute(mdl, "TimeLimit", 3600)
     set_optimizer_attribute(mdl, "Threads", 1)
 
-    optimize!(mdl)
+    # set_attribute(mdl, "LazyConstraints", 1)
+
+    # set_attribute(mdl,MOI.LazyConstraintCallback(),(cb_data) -> begin 
+    #     callBackFunction(cb_data,g,mdl,pm,ordering,y)
+    # end)
+
+    optimizeWithCuts(g,mdl,pm,order,y)
+
+    # optimize!(mdl)
+
     ret_value = 0
 
     status = termination_status(mdl)

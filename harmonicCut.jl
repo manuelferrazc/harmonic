@@ -15,7 +15,7 @@ end
 
 function readParam(x)
     if length(x) == 3 return Param(x[1],x[2],x[3],"","") end
-    if length(x) == 5 return Param(x[1], x[2], x[3], x[4], x[5]) end
+    if length(x) >= 5 return Param(x[1], x[2], x[3], x[4], x[5]) end
     return Param("grafo1.col", "saida.txt", "NO","","")
 end
 
@@ -37,7 +37,7 @@ else
     close(fin)
 
     
-    if g.n>50
+    if g.n>=40
         exit(0)
     end
 
@@ -139,8 +139,8 @@ else
     set_optimizer_attribute(mdl, "TimeLimit", 3600)
     set_optimizer_attribute(mdl, "Threads", 1)
 
-    optimize!(mdl)
-    # run(g,mdl,pm,order,auxy)
+    # optimize!(mdl)
+    run(g,mdl,pm,order,auxy)
     ret_value = 0
 
     status = termination_status(mdl)
