@@ -134,7 +134,7 @@ else
     #    print(f, mdl)
     #end
 
-    set_optimizer_attribute(mdl, "MemLimit", 12)
+    set_optimizer_attribute(mdl, "MemLimit", 18)
     set_optimizer_attribute(mdl, "TimeLimit", 3600)
     set_optimizer_attribute(mdl, "Threads", 1)
 
