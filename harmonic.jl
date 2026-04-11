@@ -144,9 +144,13 @@ else
     #     callBackFunction(cb_data,g,mdl,pm,ordering,y)
     # end)
 
-    optimizeWithCuts(g,mdl,pm,order,y)
+    cuts = 0
 
-    # optimize!(mdl)
+    if length(ARGS)>3
+        cuts = optimizeWithCuts(g,mdl,pm,order,y)
+    else
+        optimize!(mdl)
+    end
 
     ret_value = 0
 
@@ -190,13 +194,15 @@ else
 	println("Nodes = ", solvernodes)
 	solvertime = solve_time(mdl)
 	println("Solver time = ",solvertime)
-        
+    println("# of User cuts = ",cuts)
+     
+    
     if status==TIME_LIMIT
         solvertime = "timeout"
     end
 
 	write(fout, pm.filein)
-	write(fout, ";$bestsol;$bestbound;$gap;$solvernodes;$solvertime\n")
+	write(fout, ";$bestsol;$bestbound;$gap;$solvernodes;$solvertime;$cuts\n")
     # write(fout,";$bestsol;$solvertime\n");
 	close(fout)
 	return ret_value

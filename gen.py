@@ -2,8 +2,14 @@ import random
 
 
 sizes = [10, 20, 30, 40, 50]
-edges = [0.01, 0.03, 0.05, 0.1, 0.15, 0.2, 0.3]
-
+edges = {
+    0.01:'0.01',
+    0.03:'0.03',
+    0.05:'0.05',
+    0.1 :'0.10',
+    0.2 :'0.20',
+    0.3 :'0.30'
+}
 
 def genGraph(n,e):
     x = []
@@ -42,9 +48,10 @@ def printGraph(n,edges,filename):
 def main():
     for n in sizes:
         for e in edges:
-            l = genGraph(n,e)
+            for i in range(1,6):
+                l = genGraph(n,e)
 
-            printGraph(n,l,f'instance/MyTests/{n}_{e}.txt')
+                printGraph(n,l,f'instance/MyTests/RAND{i}/{n}_{edges[e]}.txt')
 
 
 if __name__=='__main__':

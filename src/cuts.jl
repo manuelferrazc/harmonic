@@ -69,21 +69,16 @@ function findIndSetGreedy(
         end
     end
 
-    # println(lambda)
-    # println("size = $(length(lambda))")
-    
     while length(candidates)>0
         nx::Int = -1
         val::Float64 = -1
         
         for i in candidates
-            # println(i)
             if lambda[v,i]>val
                 val = lambda[v,i]
                 nx = i
             end
         end
-        # exit(0)
 
         push!(S,nx)
         delete!(candidates,nx)
@@ -173,7 +168,7 @@ function cut1(g2::myGraph,
         end
     end
 
-    return qtd==0
+    return qtd
 end
 
 ############ END FIRST CUT ############
@@ -278,12 +273,12 @@ function cut2(  g::myGraph,
                     )
                 end
 
-                return false
+                return 1
             end
         end
     end
 
-    return true
+    return 0
 end
 
 ############ END SECOND CUT ############
@@ -296,7 +291,7 @@ end
 # this function:
 # 1 - optimize the model
 # 2 - tries to add user cuts. if it finds any valid
-#     cut that increases the answer, adds it and returns to step 1
+#     cut that makes the current solution invalid, adds it and returns to step 1
 function run(g::myGraph, mdl::Model, pm, ordering::Vector{Int},x)
     order2 = [(ordering[i],i) for i in 1:g.n]
     sort!(order2)
@@ -325,17 +320,15 @@ function run(g::myGraph, mdl::Model, pm, ordering::Vector{Int},x)
     while true
         optimize!(mdl)
         copy = value.(x)
-        b = true
+        qtd::Int = 0        
         
         if length(ARGS)==6
-            b = b && cut1(g2,md_aux,mdl,ordering,order2,first,notNeig,deg,x,LP,copy)
-        end
-        
-        if cut2(g,g2,md_aux2,mdl,ordering,order2,notNeig,x,copy)==false
-            b = false
+            qtd += cut1(g2,md_aux,mdl,ordering,order2,first,notNeig,deg,x,LP,copy)
+        else 
+            qtd += cut2(g,g2,md_aux2,mdl,ordering,order2,notNeig,x,copy)==false
         end
 
-        if b break end
+        if qtd==0 break end
     end
 end
 
@@ -345,7 +338,7 @@ function optimizeWithCuts(g::myGraph, mdl::Model, pm, ordering::Vector{Int},x)
     order2 = [(ordering[i],i) for i in 1:g.n]
     sort!(order2)
 
-    # set_silent(mdl)
+    set_silent(mdl)
     
     g2 = N2(g)
     
@@ -366,6 +359,8 @@ function optimizeWithCuts(g::myGraph, mdl::Model, pm, ordering::Vector{Int},x)
                 for i in 1:g.n,j in 1:g.n if i!=j)
 
     
+    cuts::Int = 0
+
     function callBackFunction(cb_data)
         status = callback_node_status(cb_data, mdl)
         if status != MOI.CALLBACK_NODE_STATUS_FRACTIONAL
@@ -374,13 +369,18 @@ function optimizeWithCuts(g::myGraph, mdl::Model, pm, ordering::Vector{Int},x)
 
         x_copy = callback_value.(Ref(cb_data), x)
 
-        cut1(g2,md_aux,mdl,ordering,order2,first,notNeig,deg,x,LP,x_copy,true,cb_data)
-        # cut2(g,g2,md_aux2,mdl,ordering,order2,notNeig,x,x_copy,true,cb_data)
+        if length(ARGS)==6
+            cuts += cut1(g2,md_aux,mdl,ordering,order2,first,notNeig,deg,x,LP,x_copy,true,cb_data)
+        else 
+            cuts += cut2(g,g2,md_aux2,mdl,ordering,order2,notNeig,x,x_copy,true,cb_data)
+        end
     end
 
     set_attribute(mdl, "PreCrush", 1)
     set_attribute(mdl, MOI.UserCutCallback(), callBackFunction)
     optimize!(mdl)
+
+    return cuts
 
 end
 
