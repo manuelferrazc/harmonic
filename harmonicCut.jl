@@ -37,7 +37,7 @@ else
     close(fin)
 
     
-    if g.n>=40
+    if g.n>=60
         exit(0)
     end
 
@@ -139,8 +139,15 @@ else
     set_optimizer_attribute(mdl, "TimeLimit", 3600)
     set_optimizer_attribute(mdl, "Threads", 1)
 
-    # optimize!(mdl)
-    run(g,mdl,pm,order,auxy)
+    cuts = 0
+
+    if length(ARGS)>3
+        cuts = run(g,mdl,pm,order,auxy)
+        # optimizeWithCuts(g,mdl,pm,order,y)
+    else
+        set_silent(mdl)
+        optimize!(mdl)
+    end
     ret_value = 0
 
     status = termination_status(mdl)
@@ -152,7 +159,7 @@ else
         solvertime = solve_time(mdl)
         println("Solver time = ",solvertime)
         # write(fout, ";-;-;-;-;memlimit\n")
-        write(fout, ";-;memlimit\n")
+        write(fout, ";-;memlimit;-\n")
         
         close(fout)
 
@@ -190,7 +197,7 @@ else
 
 		write(fout, pm.filein)
 		# write(fout, ";$bestsol;$bestbound;$gap;$solvernodes;$solvertime\n")
-        write(fout,";$bestsol;$solvertime\n");
+        write(fout,";$bestsol;$solvertime;$cuts\n");
 		close(fout)
 		return ret_value
 		

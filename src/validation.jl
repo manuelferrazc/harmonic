@@ -1,5 +1,9 @@
 include("graph.jl")
 
+function isOne(x)
+    return abs(x-1)<1e-6
+end
+    
 function maxDegreeOrdering(g::myGraph)
     order = [0 for v=1:g.n]
     vert = [v for v=1:g.n]
@@ -215,7 +219,7 @@ function AREPval( y, g, n, order)
     cor = 1;
 
     for v in 1:n
-        if x[v,v] == 1
+        if isOne(x[v,v])
             colors[v] = cor
             cor = cor + 1
         end
@@ -223,8 +227,8 @@ function AREPval( y, g, n, order)
 
     for v in 1:n
         for u in 1:n
-            if !hasEdge(h,v,u) && u!= v && (order[v] < order[u])
-                if x[v,u] == 1 && colors[u] == -1
+            if !hasEdge(h,v,u) && u!= v && (order[v] <= order[u])
+                if isOne(x[v,u]) && colors[u] == -1
                     colors[u] = colors[v]
                 end
             end

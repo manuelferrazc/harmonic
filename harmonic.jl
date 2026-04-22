@@ -185,7 +185,7 @@ else
 	    # println("OK")
 	end
 
-	bestsol = objective_value(mdl)
+	bestsol = round(objective_value(mdl))
 	println("bestsol = ", bestsol)
 	gap = relative_gap(mdl)
 	bestbound = objective_bound(mdl)

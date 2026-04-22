@@ -325,7 +325,7 @@ function run(g::myGraph, mdl::Model, pm, ordering::Vector{Int},x)
         if length(ARGS)==6
             qtd += cut1(g2,md_aux,mdl,ordering,order2,first,notNeig,deg,x,LP,copy)
         else 
-            qtd += cut2(g,g2,md_aux2,mdl,ordering,order2,notNeig,x,copy)==false
+            qtd += cut2(g,g2,md_aux2,mdl,ordering,order2,notNeig,x,copy)
         end
 
         if qtd==0 break end
