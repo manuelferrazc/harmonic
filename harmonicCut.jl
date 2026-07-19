@@ -35,11 +35,7 @@ else
     println(pm.filein)
     g = readGraph(fin)
     close(fin)
-
     
-    if g.n>=60
-        exit(0)
-    end
 
     fsol = open("SOLUTIONS.txt", "a")
 
@@ -135,7 +131,7 @@ else
     #    print(f, mdl)
     #end
 
-    set_optimizer_attribute(mdl, "MemLimit", 11)
+    set_optimizer_attribute(mdl, "MemLimit", 18)
     set_optimizer_attribute(mdl, "TimeLimit", 3600)
     set_optimizer_attribute(mdl, "Threads", 1)
 
@@ -190,6 +186,7 @@ else
 		# println("Nodes = ", solvernodes)
 		solvertime = solve_time(mdl)
 		println("Solver time = ",solvertime)
+        println("# of cuts = " ,cuts)
         
         if status==TIME_LIMIT
             solvertime = "timeout"

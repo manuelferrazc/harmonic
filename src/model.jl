@@ -5,7 +5,7 @@ using JuMP
 using Gurobi
 using DataStructures
 
-function STDFormulation(g::myGraph)
+function STDFormulation(g::myGraph,clique_edge_cover::Function)
     cliques = clique_edge_cover([i for i=1:g.n], g)
     md = Model(Gurobi.Optimizer)
     c = Int( min( ceil(2*Delta(g)*sqrt(g.n-1)),  g.n ) ) 		
@@ -69,7 +69,7 @@ function STDFormulation(g::myGraph)
 
 end
 
-function repFormulation(g::myGraph)
+function repFormulation(g::myGraph,clique_edge_cover::Function)
     md =  Model(Gurobi.Optimizer)
     h = N2(g)
 	cliquesH = [clique_edge_cover(toList(getAnti(h, v)), h) for v=1:g.n] 
@@ -138,7 +138,7 @@ function repFormulation(g::myGraph)
 end
 
 
-function arepFormulation(g::myGraph, ordering::Vector{Int64}, rel::Bool = false)
+function arepFormulation(g::myGraph, ordering::Vector{Int64},clique_edge_cover::Function, rel::Bool = false)
     md =  Model(Gurobi.Optimizer)
     h = N2(g)
 	cliquesH = [clique_edge_cover(toList(getAntiPlus(h, v, ordering)), h) for v=1:g.n] 
@@ -212,166 +212,3 @@ function arepFormulation(g::myGraph, ordering::Vector{Int64}, rel::Bool = false)
 
 end
 
-
-# function cliqueSeqFormulation(g::myGraph, get_clique::F) where {F}
-#     ordering::Vector{Int64} = [0 for i in 1:g.n]
-
-#     cliques = []
-#     sub = [i for i in 1:g.n]
-#     h = N2(g)
-
-#     while length(sub)>0
-#         cl = get_clique(h,sub)
-#         push!(cliques,cl)
-        
-#         for i in cl
-#             ordering[i] = length(cliques)
-#         end
-
-#         setdiff!(sub,cl)
-#     end
-
-#     md =  Model(Gurobi.Optimizer)
-# 	cliquesH = [clique_edge_cover(toList(getAntiPlus(h, v, ordering)), h) for v=1:g.n] 
-# 	cliquesG = clique_edge_cover([i for i=1:g.n], g)
-	
-#     #variables
-#     @variable(md, x[i=1:g.n, j=1:g.n; !hasEdge(h, i, j) && ordering[i] <= ordering[j] ] , Bin)
-
-#     #representative constraint
-#     for v in 1:h.n
-#         lst = [u for u in 1:g.n if (!hasEdge(h, u, v) && ordering[u] <= ordering[v])]
-#         con = @constraint(md, sum(x[y, v] for y in lst) == 1)
-#         set_name(con, "REP CONST V=$v ")
-#     end
-
-
-#     #stable set constraints
-#     for v in 1:h.n
-#         for u in toList(getAntiPlus(h, v, ordering))
-#             con = @constraint(md, x[v,u] <=  x[v,v])
-#             set_name(con, "SINGLE CONST V=$v U=$u")
-#         end
-#         for cl in cliquesH[v]
-#         	con = @constraint(md,  sum(x[v, u] for u in cl) <= x[v,v])
-#             set_name(con, "EDGE CONST Clique=$cl and V=$v")
-#         end
-#     end
-
-#     for v in 1:g.n
-# 		for u in 1:g.n
-# 			lst = intersect(getNeigList(g, v), toList(getAntiPlus(h, u, ordering)))
-# 			if !isempty(lst)
-# 				con = @constraint(md, sum(x[u, w] for w in lst) <= x[u,u])
-#             	set_name(con, "HARMONIC SIMPLE V=$v COLOR U=$u")
-#             end
-#         end
-#     end
-
-#     #edge restriction for diferent vertices
-#     for xl in cliquesG
-#         for yl in cliquesG
-#         	if (isempty(intersect(xl, yl)))
-#             	for v in 1:g.n
-#             	    for u in (v+1):g.n
-#             	    	xlv = intersect(xl, union(toList(getAntiPlus(h, v, ordering)), [v]) )
-#             	    	ylv = intersect(yl, union(toList(getAntiPlus(h, v, ordering)), [v]) )
-#             	    	xlu = intersect(xl, union(toList(getAntiPlus(h, u, ordering)), [u]) )
-#             	    	ylu = intersect(yl, union(toList(getAntiPlus(h, u, ordering)), [u]) )
-#             	    	if ((!isempty(xlv) || !isempty(ylv) ) && (!isempty(xlu) || !isempty(ylu) ) )
-#          	               con = @constraint(md, sum(x[v, z] for z in xlv)
-#             	            + sum(x[v, z] for z in ylv) + sum(x[u, z] for z in xlu)
-#             	            + sum(x[u, z] for z in ylu) <= 1 + x[u,u] + x[v,v])
-#             	            set_name(con, "HARMONIC COMPOST CL1=$xl CL2=$yl VERTICES V=$v and U=$u ")
-#             	        end    
-#                     end
-#                 end
-#             end
-#         end
-#     end    
-    
-
-#     #objective function
-#     @objective(md, Min, sum(x[v, v] for v = 1:g.n))
-
-#     return (md, x)
-
-# end
-
-# function oneCliqueFormulation(g::myGraph, ordering::Vector{Int64}, get_clique::F) where {F}
-#     md =  Model(Gurobi.Optimizer)
-#     h = N2(g)
-    
-#     for i = 1:g.n
-#         ordering[i] += 1
-#     end
-    
-#     for i in get_clique(h,[i for i = 1:g.n])
-#         ordering[i] = 1
-#     end
-
-#     cliquesH = [clique_edge_cover(toList(getAntiPlus(h, v, ordering)), h) for v=1:g.n] 
-#     cliquesG = clique_edge_cover([i for i=1:g.n], g)
-
-#     #variables
-#     @variable(md, x[i=1:g.n, j=1:g.n; !hasEdge(h, i, j) && (ordering[i] <= ordering[j]) ] , Bin)
-
-#     #representative constraint
-#     for v in 1:h.n
-#         lst = [u for u in 1:g.n if (!hasEdge(h, u, v) && (ordering[u] <= ordering[v]))]
-#         con = @constraint(md, sum(x[y, v] for y in lst) == 1)
-#         set_name(con, "REP CONST V=$v ")
-#     end
-
-
-#     #stable set constraints
-#     for v in 1:h.n
-#         for u in toList(getAntiPlus(h, v, ordering))
-#             con = @constraint(md, x[v,u] <=  x[v,v])
-#             set_name(con, "SINGLE CONST V=$v U=$u")
-#         end
-#         for cl in cliquesH[v]
-#         	con = @constraint(md,  sum(x[v, u] for u in cl) <= x[v,v])
-#             set_name(con, "EDGE CONST Clique=$cl and V=$v")
-#         end
-#     end
-
-#     for v in 1:g.n
-# 		for u in 1:g.n
-# 			lst = intersect(getNeigList(g, v), toList(getAntiPlus(h, u, ordering)))
-# 			if !isempty(lst)
-# 				con = @constraint(md, sum(x[u, w] for w in lst) <= x[u,u])
-#             	set_name(con, "HARMONIC SIMPLE V=$v COLOR U=$u")
-#             end
-#         end
-#     end
-
-#     #edge restriction for diferent vertices
-#     for xl in cliquesG
-#         for yl in cliquesG
-#         	if (isempty(intersect(xl, yl)))
-#             	for v in 1:g.n
-#             	    for u in (v+1):g.n
-#             	    	xlv = intersect(xl, union(toList(getAntiPlus(h, v, ordering)), [v]) )
-#             	    	ylv = intersect(yl, union(toList(getAntiPlus(h, v, ordering)), [v]) )
-#             	    	xlu = intersect(xl, union(toList(getAntiPlus(h, u, ordering)), [u]) )
-#             	    	ylu = intersect(yl, union(toList(getAntiPlus(h, u, ordering)), [u]) )
-#             	    	if ((!isempty(xlv) || !isempty(ylv) ) && (!isempty(xlu) || !isempty(ylu) ) )
-#          	               con = @constraint(md, sum(x[v, z] for z in xlv)
-#             	            + sum(x[v, z] for z in ylv) + sum(x[u, z] for z in xlu)
-#             	            + sum(x[u, z] for z in ylu) <= 1 + x[u,u] + x[v,v])
-#             	            set_name(con, "HARMONIC COMPOST CL1=$xl CL2=$yl VERTICES V=$v and U=$u ")
-#             	        end    
-#                     end
-#                 end
-#             end
-#         end
-#     end    
-    
-
-#     #objective function
-#     @objective(md, Min, sum(x[v, v] for v = 1:g.n))
-
-#     return (md, x)
-
-# end

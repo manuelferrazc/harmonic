@@ -1,216 +1,149 @@
-include("src/graph.jl")
-include("src/set.jl")
-include("src/model.jl")
-include("src/validation.jl")
 include("src/cuts.jl")
+include("src/graph.jl")
+include("src/model.jl")
+include("src/params.jl")
+include("src/set.jl")
+include("src/validation.jl")
 
-mutable struct Param
-    filein::String
-    fileout::String
-    option::String
-    greedy::String
-    all::String
-end
-
-function readParam(x)
-    if length(x) == 3 return Param(x[1],x[2],x[3],"","") end
-    if length(x) >= 5 return Param(x[1], x[2], x[3], x[4], x[5]) end
-    return Param("grafo1.col", "saida.txt", "NO","","")
-end
-
-
-pm = readParam(ARGS)
-println(pm)
-
-
-if pm.option == "NO"
-    println("INVALID NUMBER OF ARGUMENTS!")
-else
+function selectModel(g::myGraph,pm::Dict{String,Any})
     mdl = devnull
     y = devnull
     order = devnull
-    fin = open(pm.filein,"r")
-    fout = open(pm.fileout, "a")
-    println(pm.filein)
+    clique_edge_cover = get_clique_edge_cover_function(pm["cover_function"])
+    
+    if pm["option"] == "PURE" mdl, y = repFormulation(g,clique_edge_cover)
+    elseif pm["option"] == "PUREN"
+        mdl, y = repFormulation(g,clique_edge_cover)
+        set_optimizer_attribute(mdl, "NodeLimit", 1)
+    elseif pm["option"] == "MAX"
+        order = maxDegreeOrdering(g)
+        mdl, y = arepFormulation(g, order, clique_edge_cover)
+    elseif pm["option"] == "MAX2"
+        g2 = N2(g)
+        order = maxDegreeOrdering(g2)
+        mdl, y = arepFormulation(g, order, clique_edge_cover)
+    elseif pm["option"] == "MIN"
+        order = minDegreeOrdering(g)
+        mdl, y = arepFormulation(g, order, clique_edge_cover)
+    elseif pm["option"] == "DMAX"
+        order = maxDynamicDegreeOrdering(g)
+        mdl, y = arepFormulation(g, order, clique_edge_cover)
+    elseif pm["option"] == "MAXN"
+        order = maxDegreeOrdering(g)
+        mdl, y = arepFormulation(g, order, clique_edge_cover)
+        set_optimizer_attribute(mdl, "NodeLimit", 1)
+    elseif pm["option"] == "STD"
+        mdl, y = STDFormulation(g, clique_edge_cover)
+    elseif pm["option"] == "STDN"
+        mdl, y = STDFormulation(g, clique_edge_cover)
+        set_optimizer_attribute(mdl, "NodeLimit", 1)
+    elseif pm["option"] == "CSEQ"
+        order = clique_ordering(g, max_clique)
+        mdl, y = arepFormulation(g, order, clique_edge_cover)
+    elseif pm["option"] == "ONECMAX"
+        order = maxDegreeOrdering(g)
+        order = one_clique_ordering(g, order, max_clique)
+        mdl, y = arepFormulation(g, order, clique_edge_cover)
+    elseif pm["option"] == "ONECDMAX"
+        order = maxDynamicDegreeOrdering(g)
+        order = one_clique_ordering(g, order, max_clique,true)
+        mdl, y = arepFormulation(g, order, clique_edge_cover)
+    elseif pm["option"] == "GCSEQ"
+        order = clique_ordering(g, max_clique_greedy)
+        mdl, y = arepFormulation(g, order, clique_edge_cover)
+    elseif pm["option"] == "ONEGCMAX"
+        order = maxDegreeOrdering(g)
+        order = one_clique_ordering(g, order, max_clique_greedy)
+        mdl, y = arepFormulation(g, order, clique_edge_cover)
+    elseif pm["option"] == "ONEGCDMAX"
+        order = [0 for i in 1:g.n]
+        order = one_clique_ordering(g, order, max_clique_greedy,true)
+        mdl, y = arepFormulation(g, order, clique_edge_cover)
+    else
+        println("ERRO OPÇÂO INVALIDA!")
+        exit(1)
+    end
+    
+    return mdl,y,order
+end
+
+function main()
+    pm = parse_commandline()
+    print_args(pm)
+    
+    fin = open(pm["filein"],"r")
     g = readGraph(fin)
     close(fin)
 
-    
-    if g.n>50
+    if g.n < pm["min_vertices"] || pm["max_vertices"] < g.n
         exit(0)
     end
 
     fsol = open("SOLUTIONS.txt", "a")
 
+    mdl,y,order = selectModel(g,pm)
 
-    if pm.option == "PURE"
-        (aux, auxy) = repFormulation(g)
-        mdl = aux
-        y = auxy
-    elseif pm.option == "PUREN"
-        (aux, auxy) = repFormulation(g)
-        set_optimizer_attribute(aux, "NodeLimit", 1)
-        mdl = aux
-        y = auxy
-    elseif pm.option == "ASS"
-        order = maxDegreeOrdering(g)
-        (aux, auxy) = arepFormulation(g, order)
-        mdl = aux
-        y = auxy
-    elseif pm.option == "ASS2"
-        g2 = N2(g)
-        order = maxDegreeOrdering(g2)
-        (aux, auxy) = arepFormulation(g, order)
-        mdl = aux
-        y = auxy
-    elseif pm.option == "ASSMIN"
-        order = minDegreeOrdering(g)
-        (aux, auxy) = arepFormulation(g, order)
-        mdl = aux
-        y = auxy
-    elseif pm.option == "ASSDMAX"
-        order = maxDynamicDegreeOrdering(g)
-        (aux, auxy) = arepFormulation(g, order)
-        mdl = aux
-        y = auxy
-    elseif pm.option == "ASSN"
-        order = maxDegreeOrdering(g)
-        (aux, auxy) = arepFormulation(g, order)
-        set_optimizer_attribute(aux, "NodeLimit", 1)
-        mdl = aux
-        y = auxy
-    elseif pm.option == "STDN"
-        (aux, auxy) = STDFormulation(g)
-        set_optimizer_attribute(aux, "NodeLimit", 1)
-        mdl = aux
-        y = auxy
-
-    elseif pm.option == "CSEQ"
-        order = clique_ordering(g, max_clique)
-        (aux, auxy) = arepFormulation(g, order)
-        mdl = aux
-        y = auxy
-    elseif pm.option == "ONECMAX"
-        order = maxDegreeOrdering(g)
-        order = one_clique_ordering(g, order, max_clique)
-        (aux, auxy) = arepFormulation(g, order)
-        mdl = aux
-        y = auxy
-    elseif pm.option == "ONECDMAX"
-        order = maxDynamicDegreeOrdering(g)
-        order = one_clique_ordering(g, order, max_clique,true)
-        (aux, auxy) = arepFormulation(g, order)
-        mdl = aux
-        y = auxy
-
-    elseif pm.option == "GCSEQ"
-        order = clique_ordering(g, max_clique_greedy)
-
-        (aux, auxy) = arepFormulation(g, order)
-        mdl = aux
-        y = auxy
-    elseif pm.option == "ONEGCMAX"
-        order = maxDegreeOrdering(g)
-        order = one_clique_ordering(g, order, max_clique_greedy)
-        (aux, auxy) = arepFormulation(g, order)
-        mdl = aux
-        y = auxy
-    elseif pm.option == "ONEGCDMAX"
-        order = [0 for i in 1:g.n]
-        order = one_clique_ordering(g, order, max_clique_greedy,true)
-        (aux, auxy) = arepFormulation(g, order)
-        mdl = aux
-        y = auxy
-    
-    else
-        println("ERRO OPÇÂO INVALIDA!")
-        exit(1)
-        (aux, auxy) = STDFormulation(g)
-        mdl = aux
-        y = auxy
-    end
-
-    #open("model.lp", "w") do f
-    #    print(f, mdl)
-    #end
-
-    set_optimizer_attribute(mdl, "MemLimit", 18)
-    set_optimizer_attribute(mdl, "TimeLimit", 3600)
-    set_optimizer_attribute(mdl, "Threads", 1)
-
-    # set_attribute(mdl, "LazyConstraints", 1)
-
-    # set_attribute(mdl,MOI.LazyConstraintCallback(),(cb_data) -> begin 
-    #     callBackFunction(cb_data,g,mdl,pm,ordering,y)
-    # end)
+    set_optimizer_attribute(mdl, "MemLimit", pm["memlimit"])
+    set_optimizer_attribute(mdl, "TimeLimit", pm["timelimit"])
+    set_optimizer_attribute(mdl, "Threads", pm["threads"])
 
     cuts = 0
 
-    if length(ARGS)>3
-        cuts = optimizeWithCuts(g,mdl,pm,order,y)
-    else
+    if pm["cut"]==0
         optimize!(mdl)
+    elseif pm["cut"]==1
+        cuts = optimizeWithCut1(g,mdl,pm,order,y)
+    elseif pm["cut"]==2
+        cuts = optimizeWithCut2(g,mdl,pm,order,y)
     end
+    
 
-    ret_value = 0
-
+    fout = open(pm["fileout"], "a")
     status = termination_status(mdl)
     if status==MEMORY_LIMIT
         println("Memory limit!")
 
-        write(fout, pm.filein)
-
+        write(fout, pm["filein"])
         solvertime = solve_time(mdl)
-        println("Solver time = ",solvertime)
-        # write(fout, ";-;-;-;-;memlimit\n")
-        write(fout, ";-;memlimit\n")
-        
-        close(fout)
 
+        println("Solver time = ",solvertime)
+        write(fout, ";-;-;-;-;memlimit;-\n")
+        close(fout)
+        
         return 0
     end
 
-    #solution_summary(mdl)
-    
-    #if is_solved_and_feasible(mdl)
+    ret_value = devnull
 
-	if pm.option == "PURE"
-	    ret_value = REPval(y, g, g.n)
-	elseif pm.option == "STD"
-	    ret_value = STDval(y, g, g.n)
-	else
-        # if pm.option == "ASS" || pm.option == "ASSMIN" || pm.option == "ASSDMAX"
-	    ret_value = AREPval(y, g, g.n, order)    
-	# else
-	    # println("OK")
-	end
+    if pm["option"] in ["PURE", "PUREN"]
+        ret_value = REPval(y, g, g.n)
+    elseif pm["option"] in ["STD", "STDN"]
+        ret_value = STDval(y, g, g.n)
+    else
+        ret_value = AREPval(y, g, g.n, order)    
+    end
 
-	bestsol = round(objective_value(mdl))
-	println("bestsol = ", bestsol)
-	gap = relative_gap(mdl)
-	bestbound = objective_bound(mdl)
-	println("bestbound = ", bestbound)
-	solvernodes = node_count(mdl)
-	println("Nodes = ", solvernodes)
-	solvertime = solve_time(mdl)
-	println("Solver time = ",solvertime)
+    bestsol = round(objective_value(mdl))
+    println("bestsol = ", bestsol)
+    gap = relative_gap(mdl)
+    bestbound = objective_bound(mdl)
+    println("bestbound = ", bestbound)
+    solvernodes = node_count(mdl)
+    println("Nodes = ", solvernodes)
+    solvertime = solve_time(mdl)
+    println("Solver time = ",solvertime)
     println("# of User cuts = ",cuts)
-     
     
     if status==TIME_LIMIT
         solvertime = "timeout"
     end
 
-	write(fout, pm.filein)
-	write(fout, ";$bestsol;$bestbound;$gap;$solvernodes;$solvertime;$cuts\n")
-    # write(fout,";$bestsol;$solvertime\n");
-	close(fout)
-	return ret_value
-		
-	#else
-	#	write(fout, pm.filein)
-	#	write(fout, ";-2;-2;-2;-2;-2\n")
-	#	close(fout)
-	#end
-	return 0
+    write(fout, pm["filein"])
+    write(fout, ";$bestsol;$bestbound;$gap;$solvernodes;$solvertime;$cuts\n")
+    close(fout)
+    return ret_value
+end
+
+if abspath(PROGRAM_FILE) == @__FILE__
+    return main()
 end

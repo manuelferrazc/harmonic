@@ -13,26 +13,16 @@ end
 
 function readGraph(f)
     g = myGraph(0,0)
-    #println(f)
     for l in eachline(f)
-        #println(l)
-
         q = split(l, " ")
-
-        #for i in 1:length(q)
-        #    println(q[i])
-        #end
-
         a = q[1]
+
         if a == "p"
-
-            #println("OK!")
-
             n = parse(Int64, q[3])
             g = myGraph(n,0)
+
         elseif a == "e"
             addEdge(g, parse(Int64, q[2]), parse(Int64, q[3]))
-        else
         end
     end
     return g
