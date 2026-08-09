@@ -157,8 +157,8 @@ function cut1(
             union!(neig_S,getNeigList(g,s))
         end
 
-        S_bar = neig_S
-        for s in S
+        S_bar = copy(neig_S)
+        for s in neig_S
             union!(S_bar,toList(getAntiMinus(g2,s,order)))
         end
 

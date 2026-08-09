@@ -1,7 +1,19 @@
-include("src/cuts.jl")
 include("src/graph.jl")
-include("src/model.jl")
 include("src/params.jl")
+
+pm::Dict{String,Any} = Dict{String,Any}()
+g::myGraph = myGraph(0,0)
+
+if abspath(PROGRAM_FILE) == @__FILE__
+    pm = parse_commandline()
+    g = readGraph(pm["filein"])
+    if g.n < pm["min_vertices"] || pm["max_vertices"] < g.n
+        exit(0)
+    end
+end
+
+include("src/cuts.jl")
+include("src/model.jl")
 include("src/set.jl")
 include("src/validation.jl")
 
@@ -68,16 +80,12 @@ function selectModel(g::myGraph,pm::Dict{String,Any})
 end
 
 function main()
-    pm = parse_commandline()
+    global pm
+    global g
     print_args(pm)
     
     fin = open(pm["filein"],"r")
-    g = readGraph(fin)
     close(fin)
-
-    if g.n < pm["min_vertices"] || pm["max_vertices"] < g.n
-        exit(0)
-    end
 
     fsol = open("SOLUTIONS.txt", "a")
 
