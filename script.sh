@@ -5,8 +5,7 @@ options=("MAX")
 # options=("ASS" "ASS2" "ASSMIN" "ASSDMAX" "CSEQ" "ONECMAX" "ONECDMAX" "GCSEQ" "ONEGCMAX" "ONEGCDMAX")
 
 fracs=("0.05" 0.1 0.2 0.3 0.4 0.5 0.6 0.7)
-# skips=(-1 2 10 100 1000)
-skips=(10 100 1000)
+skips=(-1 2 10 100 1000)
 file="instance/MyTests/RAND1/50_0.30.txt"
 for i in 1; do
   # for file in "instance/MyTests/RAND${i}"/*; do
