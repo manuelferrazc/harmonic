@@ -13,6 +13,7 @@ if abspath(PROGRAM_FILE) == @__FILE__
 end
 
 include("src/cuts.jl")
+include("src/cut3.jl")
 include("src/model.jl")
 include("src/set.jl")
 include("src/validation.jl")
@@ -103,6 +104,10 @@ function main()
         cuts = optimizeWithCut1(g,mdl,pm,order,y)
     elseif pm["cut"]==2
         cuts = optimizeWithCut2(g,mdl,pm,order,y)
+    elseif pm["cut"]==3
+        cuts = optimizeWithCut3(g,mdl,pm,order,y)
+        # mudar o modelo ou algo assim pro abaixo funcionar
+        # ou criar fluxo alternativo
     end
     
 

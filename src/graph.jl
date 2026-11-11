@@ -156,6 +156,19 @@ function getAntiMinus(g::myGraph, v::Integer, ordering::Vector{Int64})
     return p
 end
 
+# List of vertices that are not adjacents of v and are smaller or equal than v in the ordering
+
+function getAntiMinusEq(g::myGraph, v::Integer, ordering::Vector{Int64})
+    p = myBitSet(g.n)
+    for u = 1:g.n
+        p.elems[u] = false
+        if !hasEdge(g, u, v) && (ordering[u] <= ordering[v])
+            p.elems[u] = true
+        end
+    end
+    return p
+end
+
 function printGraph(g::myGraph)
     println("Grafo com |V(G)|= $(g.n) and |E| = $(g.m)")
     for i = 1:g.n

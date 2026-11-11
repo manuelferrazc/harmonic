@@ -1,8 +1,5 @@
 include("graph.jl")
-
-function isOne(x)
-    return abs(x-1)<1e-6
-end
+include("tools.jl")
     
 function maxDegreeOrdering(g::myGraph)
     order = [0 for v=1:g.n]

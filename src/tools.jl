@@ -5,6 +5,16 @@ using DataStructures
 using Gurobi
 using JuMP
 
+
+function isOne(x)
+    return abs(x-1)<1e-6
+end
+
+function isZero(x)
+	return abs(x)<1e-6
+end
+
+
 # Edges of the induced subgraph of the vertices in S
 
 function build_aux_edge_list(S::Vector{Int64}, G::myGraph)
